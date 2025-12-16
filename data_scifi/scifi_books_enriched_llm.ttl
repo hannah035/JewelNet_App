@@ -1,0 +1,1226 @@
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix isbn: <urn:isbn:> .
+@prefix jewel: <http://example.org/jewelnet/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+isbn:9780143111603 a schema1:Book ;
+    jewel:hasGenre dbr:Artificial_intelligence,
+        dbr:Cyberpunk,
+        dbr:Dystopia,
+        dbr:Science_fiction,
+        dbr:Technology,
+        dbr:Virtual_reality ;
+    dcterms:creator wd:Q980844 ;
+    dcterms:description "A deluxe hardcover edition of the pioneering cyberpunk novel that predicted our obsession with the Internet—part of Penguin Galaxy, a collectible series of six sci-fi/fantasy classics, featuring a series introduction by Neil Gaiman Winner of the AIGA + Design Observer 50 Books | 50 Covers competition Before the Internet was commonplace, William Gibson showed us the Matrix—a world within the world, the representation of every byte of data in cyberspace. Henry Dorsett Case was the sharpest data..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Neuromancer"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q980844 ;
+    schema1:datePublished "2016-10-25"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780143111603" ;
+    schema1:name "Neuromancer"@en ;
+    schema1:publisher "Penguin" .
+
+isbn:9780191017100 a schema1:Book ;
+    jewel:hasGenre dbr:Apocalyptic_and_post-apocalyptic_fiction,
+        dbr:Dystopia,
+        dbr:Science_fiction,
+        dbr:Social_science_fiction,
+        dbr:Time_travel ;
+    dcterms:creator wd:Q42511 ;
+    dcterms:description "'So, in the end, above ground you must have the Haves, pursuing pleasure and comfort and beauty, and below ground the Have-nots, the Workers...' At a Victorian dinner party, in Richmond, London, the Time Traveller returns to tell his extraordinary tale of mankind's future in the year 802,701 AD. It is a dystopian vision of Darwinian evolution, with humans split into an above-ground species of Eloi, and their troglodyte brothers. The first book H. G. Wells published, The Time Machine is a scie..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Time Machine"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q42511 ;
+    schema1:datePublished "2016-12-22"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780191017100" ;
+    schema1:name "The Time Machine"@en ;
+    schema1:publisher "Oxford University Press" .
+
+isbn:9780307455291 a schema1:Book ;
+    jewel:hasGenre dbr:Apocalyptic_and_post-apocalyptic_fiction ;
+    dcterms:creator wd:Q272610 ;
+    dcterms:description "\"In a novel set in an indefinite, futuristic, post-apocalyptic world, a father and his young son make their way through the ruins of a devastated American landscape, struggling to survive and preserve the last remnants of their own humanity.\"--"@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Road"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 34.0 ] ;
+    schema1:author wd:Q272610 ;
+    schema1:datePublished "2006-01-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780307455291" ;
+    schema1:name "The Road"@en ;
+    schema1:publisher "Vintage" .
+
+isbn:9780312863555 a schema1:Book ;
+    jewel:hasGenre dbr:Artificial_intelligence,
+        dbr:Hard_science_fiction,
+        dbr:Science_fiction,
+        dbr:Social_science_fiction ;
+    dcterms:creator wd:Q123078 ;
+    dcterms:description "Science fiction-roman."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Moon Is a Harsh Mistress"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 8.0 ] ;
+    schema1:author wd:Q123078 ;
+    schema1:datePublished "1997-06-15"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780312863555" ;
+    schema1:name "The Moon Is a Harsh Mistress"@en ;
+    schema1:publisher "Macmillan" .
+
+isbn:9780312932084 a schema1:Book ;
+    jewel:hasGenre dbr:Extraterrestrial_life,
+        dbr:Military_science_fiction,
+        dbr:Science_fiction ;
+    dcterms:creator wd:Q217110 ;
+    dcterms:description "Child-hero Ender Wiggin must fight a desperate battle against a deadly alien race if mankind is to survive."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Ender's Game"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 5.0 ;
+            schema1:reviewCount 1.0 ] ;
+    schema1:author wd:Q217110 ;
+    schema1:datePublished "1991-08-15"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780312932084" ;
+    schema1:name "Ender's Game"@en ;
+    schema1:publisher "Macmillan" .
+
+isbn:9780316134675 a schema1:Book ;
+    jewel:hasGenre dbr:Hard_science_fiction,
+        dbr:Science_fiction,
+        dbr:Space_opera ;
+    dcterms:creator wd:Q1159871 ;
+    dcterms:description "From a New York Times bestselling and Hugo award-winning author comes a modern masterwork of science fiction, introducing a captain, his crew, and a detective as they unravel a horrifying solar system wide conspiracy that begins with a single missing girl. Now a Prime Original series. Humanity has colonized the solar system—Mars, the Moon, the Asteroid Belt and beyond—but the stars are still out of our reach. Jim Holden is XO of an ice miner making runs from the rings of Saturn to the mining ..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Leviathan Wakes"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 56.0 ] ;
+    schema1:author wd:Q1159871 ;
+    schema1:datePublished "2011-06-15"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780316134675" ;
+    schema1:name "Leviathan Wakes"@en ;
+    schema1:publisher "Orbit" .
+
+isbn:9780345273444 a schema1:Book ;
+    jewel:hasGenre dbr:Extraterrestrial_life,
+        dbr:First_contact_\(science_fiction\),
+        dbr:Hard_science_fiction,
+        dbr:Science_fiction,
+        dbr:Space_exploration ;
+    dcterms:creator wd:Q47087 ;
+    dcterms:description "For use in schools and libraries only. During the twenty-second century, a space probe's investigation of a mysterious, cylindrical asteroid brings man into contact with an extra-galactic civilization."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Rendezvous with Rama"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.5 ;
+            schema1:reviewCount 2.0 ] ;
+    schema1:author wd:Q47087 ;
+    schema1:datePublished "1977-10-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780345273444" ;
+    schema1:name "Rendezvous with Rama"@en ;
+    schema1:publisher "Del Rey" .
+
+isbn:9780345333926 a schema1:Book ;
+    jewel:hasGenre dbr:Extraterrestrial_life,
+        dbr:Science_fiction,
+        dbr:Space_exploration ;
+    dcterms:creator wd:Q316610 ;
+    dcterms:description "Winner of the Hugo and Nebula Awards for best novel Four travelers come to the ringworld. . . Louis Wu: human and old; bored with having lived too fully for far too many years. Seeking a challenge, and all too capable of handling it. Nessus: a trembling coward, a puppeteer with a built-in survival pattern of nonviolence. Except that this particular puppeteer is insane. Teela Brown: human; a wide-eyed youngster with no allegiances, no experience, no abilities. And all the luck in the world. Sp..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Ringworld"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 15.0 ] ;
+    schema1:author wd:Q316610 ;
+    schema1:datePublished "1985-09-12"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780345333926" ;
+    schema1:name "Ringworld"@en ;
+    schema1:publisher "Del Rey" .
+
+isbn:9780345538987 a schema1:Book ;
+    jewel:hasGenre dbr:Biotechnology,
+        dbr:Genetic_engineering,
+        dbr:Science_fiction ;
+    dcterms:creator wd:Q172140 ;
+    dcterms:description "#1 NEW YORK TIMES BESTSELLER • From the author of Timeline, Sphere, and Congo, this is the classic thriller of science run amok that took the world by storm. Nominated as one of America’s best-loved novels by PBS’s The Great American Read “[Michael] Crichton’s dinosaurs are genuinely frightening.”—Chicago Sun-Times An astonishing technique for recovering and cloning dinosaur DNA has been discovered. Now humankind’s most thrilling fantasies have come true. Creatures extinct for eons roam Juras..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Jurassic Park"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.5 ;
+            schema1:reviewCount 4.0 ] ;
+    schema1:author wd:Q172140 ;
+    schema1:datePublished "2012-09-25"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780345538987" ;
+    schema1:name "Jurassic Park"@en ;
+    schema1:publisher "Ballantine Books" .
+
+isbn:9780374710774 a schema1:Book ;
+    dcterms:creator wd:Q1038440 ;
+    dcterms:description "A MAJOR MOTION PICTURE FROM ALEX GARLAND, STARRING NATALIE PORTMAN AND OSCAR ISAAC The Southern Reach Trilogy begins with Annihilation, the Nebula Award-winning novel that \"reads as if Verne or Wellsian adventurers exploring a mysterious island had warped through into a Kafkaesque nightmare world\" (Kim Stanley Robinson). Area X has been cut off from the rest of the continent for decades. Nature has reclaimed the last vestiges of human civilization. The first expedition returned with reports..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Annihilation"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 3.5 ;
+            schema1:reviewCount 4.0 ] ;
+    schema1:author wd:Q1038440 ;
+    schema1:datePublished "2014-02-04"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780374710774" ;
+    schema1:name "Annihilation"@en ;
+    schema1:publisher "FSG Originals" .
+
+isbn:9780385263481 a schema1:Book ;
+    jewel:hasGenre dbr:Science_fiction,
+        dbr:Space_opera ;
+    dcterms:creator wd:Q297538 ;
+    dcterms:description "A stunning tour de force filled with transcendent awe and wonder, Hyperion is a masterwork of science fiction that resonates with excitement and invention, the first volume in a remarkable epic by the multiple-award-winning author of The Hollow Man. On the world called Hyperion, beyond the reach of galactic law, waits a creature called the Shrike. There are those who worship it. There are those who fear it. And there are those who have vowed to destroy it. In the Valley of the Time Tombs, whe..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Hyperion"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q297538 ;
+    schema1:datePublished "1989-05-26"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780385263481" ;
+    schema1:name "Hyperion"@en ;
+    schema1:publisher "Crown" .
+
+isbn:9780385333481 a schema1:Book ;
+    jewel:hasGenre dbr:Science_fiction,
+        dbr:Social_science_fiction,
+        dbr:Technology ;
+    dcterms:creator wd:Q49074 ;
+    dcterms:description "“A free-wheeling vehicle . . . an unforgettable ride!”—The New York Times Cat’s Cradle is Kurt Vonnegut’s satirical commentary on modern man and his madness. An apocalyptic tale of this planet’s ultimate fate, it features a midget as the protagonist, a complete, original theology created by a calypso singer, and a vision of the future that is at once blackly fatalistic and hilariously funny. A book that left an indelible mark on an entire generation of readers, Cat’s Cradle is one of the twen..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Cat's Cradle"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q49074 ;
+    schema1:datePublished "1998-09-08"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780385333481" ;
+    schema1:name "Cat's Cradle"@en ;
+    schema1:publisher "Dial Press Trade Paperback" .
+
+isbn:9780385732550 a schema1:Book ;
+    jewel:hasGenre dbr:Dystopia,
+        dbr:Social_science_fiction ;
+    dcterms:creator wd:Q238124 ;
+    dcterms:description "At the age of twelve, Jonas, a young boy from a seemingly utopian, futuristic world, is singled out to receive special training from The Giver, who alone holds the memories of the true joys and pain of life. An ALA Notable Book for Children & Newbery Medal Winner. Reissue."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Giver"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 49.0 ] ;
+    schema1:author wd:Q238124 ;
+    schema1:datePublished "2006-01-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780385732550" ;
+    schema1:name "The Giver"@en ;
+    schema1:publisher "Delacorte Books for Young Readers" .
+
+isbn:9780441478125 a schema1:Book ;
+    jewel:hasGenre dbr:First_contact_\(science_fiction\),
+        dbr:Science_fiction,
+        dbr:Social_science_fiction ;
+    dcterms:creator wd:Q181659 ;
+    dcterms:description "50TH ANNIVERSARY EDITION—WITH A NEW INTRODUCTION BY DAVID MITCHELL AND A NEW AFTERWORD BY CHARLIE JANE ANDERS Ursula K. Le Guin’s groundbreaking work of science fiction—winner of the Hugo and Nebula Awards. A lone human ambassador is sent to the icebound planet of Winter, a world without sexual prejudice, where the inhabitants’ gender is fluid. His goal is to facilitate Winter’s inclusion in a growing intergalactic civilization. But to do so he must bridge the gulf between his own views and t..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Left Hand of Darkness"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q181659 ;
+    schema1:datePublished "1987-03-15"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780441478125" ;
+    schema1:name "The Left Hand of Darkness"@en ;
+    schema1:publisher "Penguin" .
+
+isbn:9780486784755 a schema1:Book ;
+    jewel:hasGenre dbr:Genetic_engineering,
+        dbr:Science_fiction ;
+    dcterms:creator wd:Q47152 ;
+    dcterms:description "The story of Victor Frankenstein's monstrous creation and the havoc it caused has enthralled generations of readers and inspired countless writers of horror and suspense. With the author's own 1831 introduction."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Frankenstein"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q47152 ;
+    schema1:datePublished "2013-12-03"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780486784755" ;
+    schema1:name "Frankenstein"@en ;
+    schema1:publisher "Courier Corporation" .
+
+isbn:9780553380958 a schema1:Book ;
+    jewel:hasGenre dbr:Cyberpunk,
+        dbr:Science_fiction,
+        dbr:Technology,
+        dbr:Virtual_reality ;
+    dcterms:creator wd:Q312853 ;
+    dcterms:description "The “brilliantly realized” (The New York Times Book Review) breakthrough novel from visionary author Neal Stephenson, a modern classic that predicted the metaverse and inspired generations of Silicon Valley innovators Hiro lives in a Los Angeles where franchises line the freeway as far as the eye can see. The only relief from the sea of logos is within the autonomous city-states, where law-abiding citizens don’t dare leave their mansions. Hiro delivers pizza to the mansions for a living, defe..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Snow Crash"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 112.0 ] ;
+    schema1:author wd:Q312853 ;
+    schema1:datePublished "2000-05-02"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780553380958" ;
+    schema1:name "Snow Crash"@en ;
+    schema1:publisher "Del Rey" .
+
+isbn:9780553900330 a schema1:Book ;
+    jewel:hasGenre dbr:Artificial_intelligence,
+        dbr:Science_fiction,
+        dbr:Technology ;
+    dcterms:creator wd:Q34981 ;
+    dcterms:description "This classic science fiction masterwork by Isaac Asimov weaves stories about robots, humanity, and the deep questions of existence into a novel of shocking intelligence and heart. “A must-read for science-fiction buffs and literature enjoyers alike.”—The Guardian I, Robot, the first and most widely read book in Asimov’s Robot series, forever changed the world’s perception of artificial intelligence. Here are stories of robots gone mad, of mind-reading robots, and robots with a sense of humor...."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "I, Robot"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 111.0 ] ;
+    schema1:author wd:Q34981 ;
+    schema1:datePublished "2004-06-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780553900330" ;
+    schema1:name "I, Robot"@en ;
+    schema1:publisher "Spectra" .
+
+isbn:9780553900347 a schema1:Book ;
+    jewel:hasGenre dbr:Science_fiction,
+        dbr:Social_science_fiction,
+        dbr:Space_opera ;
+    dcterms:creator wd:Q34981 ;
+    dcterms:description "The first novel in Isaac Asimov’s classic science-fiction masterpiece, the Foundation series THE EPIC SAGA THAT INSPIRED THE APPLE TV+ SERIES FOUNDATION • Nominated as one of America’s best-loved novels by PBS’s The Great American Read For twelve thousand years the Galactic Empire has ruled supreme. Now it is dying. But only Hari Seldon, creator of the revolutionary science of psychohistory, can see into the future—to a dark age of ignorance, barbarism, and warfare that will last thirty thous..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Foundation"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.5 ;
+            schema1:reviewCount 81.0 ] ;
+    schema1:author wd:Q34981 ;
+    schema1:datePublished "2004-06-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780553900347" ;
+    schema1:name "Foundation"@en ;
+    schema1:publisher "Spectra" .
+
+isbn:9780553900354 a schema1:Book ;
+    jewel:hasGenre dbr:Science_fiction,
+        dbr:Social_science_fiction,
+        dbr:Space_opera ;
+    dcterms:creator wd:Q34981 ;
+    dcterms:description "The second novel in Isaac Asimov’s classic science-fiction masterpiece, the Foundation series THE EPIC SAGA THAT INSPIRED THE APPLE TV+ SERIES FOUNDATION Led by its founding father, the psychohistorian Hari Seldon, and utilizing science and technology, the Foundation survived the greed and barbarism of its neighboring warrior-planets. Now cleverness and courage may not be enough. For the Empire—the mightiest force in the Galaxy—is even more dangerous in its death throes. Even worse, a mysteri..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Foundation and Empire"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 52.0 ] ;
+    schema1:author wd:Q34981 ;
+    schema1:datePublished "2004-06-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780553900354" ;
+    schema1:name "Foundation and Empire"@en ;
+    schema1:publisher "Spectra" .
+
+isbn:9780575079939 a schema1:Book ;
+    jewel:hasGenre dbr:Apocalyptic_and_post-apocalyptic_fiction,
+        dbr:Artificial_intelligence,
+        dbr:Dystopia,
+        dbr:Science_fiction,
+        dbr:Technology ;
+    dcterms:creator wd:Q171091 ;
+    dcterms:description "World War Terminus has left the Earth devastated. Those humans who have chosen to stay on Earth have to deal with the radioactive fallout leftover from the war. Bounty hunter Rick Deckard is one of those who has chosen to stay. When one of his colleagues is injured on the job, Rick takes over his big assignment. He must track down and 'retire' six sophisticated androids which have been banned from the planet."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Do Androids Dream of Electric Sheep?"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 5.0 ;
+            schema1:reviewCount 1.0 ] ;
+    schema1:author wd:Q171091 ;
+    schema1:datePublished "2007-01-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780575079939" ;
+    schema1:name "Do Androids Dream of Electric Sheep?"@en ;
+    schema1:publisher "Orion Books" .
+
+isbn:9780593333020 a schema1:Book ;
+    dcterms:creator wd:Q7934 ;
+    dcterms:description "Perfect for longtime fans and new readers alike—this eBook collection includes all six original novels in the Dune Saga written by Frank Herbert. DUNE IS NOW A MAJOR MOTION PICTURE directed by Denis Villeneuve, starring Timothée Chalamet, Zendaya, Jason Momoa, Rebecca Ferguson, Oscar Isaac, Josh Brolin, Stellan Skarsgård, Dave Bautista, David Dastmalchian, Stephen McKinley Henderson, Chang Chen, Sharon Duncan-Brewster, Charlotte Rampling, and Javier Bardem. In the far future, on a remote plan..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Frank Herbert's Dune Saga Collection: Books 1 - 6"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q7934 ;
+    schema1:datePublished "2020-06-02"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780593333020" ;
+    schema1:name "Frank Herbert's Dune Saga Collection: Books 1 - 6"@en ;
+    schema1:publisher "Penguin" .
+
+isbn:9780593395561 a schema1:Book ;
+    jewel:hasGenre dbr:Extraterrestrial_life,
+        dbr:First_contact_\(science_fiction\),
+        dbr:Hard_science_fiction,
+        dbr:Space_exploration ;
+    dcterms:creator wd:Q18590295 ;
+    dcterms:description "#1 NEW YORK TIMES BESTSELLER • From the author of The Martian, a lone astronaut must save the earth from disaster in this “propulsive” (Entertainment Weekly), cinematic thriller full of suspense, humor, and fascinating science—in development as a major motion picture starring Ryan Gosling. HUGO AWARD FINALIST • ONE OF THE YEAR’S BEST BOOKS: Bill Gates, GatesNotes, New York Public Library, Parade, Newsweek, Polygon, Shelf Awareness, She Reads, Kirkus Reviews, Library Journal • “An epic story o..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Project Hail Mary"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q18590295 ;
+    schema1:datePublished "2021-05-11"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780593395561" ;
+    schema1:name "Project Hail Mary"@en ;
+    schema1:publisher "National Geographic Books" .
+
+isbn:9780671461492 a schema1:Book ;
+    jewel:hasGenre dbr:Extraterrestrial_life,
+        dbr:Science_fiction,
+        dbr:Space_opera ;
+    dcterms:creator wd:Q42 ;
+    dcterms:description "Just before the Earth is demolished to make way for a new hyperspatial expressway, Arthur Dent is plucked off the planet by his friend Ford Prefect from the planet Betelgeuse and begins his hitch-hiking misadventures throughout the universe."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Hitchhiker's Guide to the Galaxy"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q42 ;
+    schema1:datePublished "1981-01-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780671461492" ;
+    schema1:name "The Hitchhiker's Guide to the Galaxy"@en .
+
+isbn:9780765377067 a schema1:Book ;
+    jewel:hasGenre dbr:Extraterrestrial_life,
+        dbr:First_contact_\(science_fiction\),
+        dbr:Hard_science_fiction,
+        dbr:Science_fiction ;
+    dcterms:creator wd:Q607588 ;
+    dcterms:description "Experience Cixin Liu's award-winning and bestselling masterpiece, The Three Body Problem. A secret military group sends signals into space in hopes of establishing contact with aliens--and succeeds. Picking up their signal is an alien civilization on the brink of destruction who now readies to invade Earth. News of the coming invasion divides humanity like never before. Some want to help the superior beings take over a world they see as corrupt. Others prepare to fight the invasion at all cos..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Three-Body Problem"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 5.0 ;
+            schema1:reviewCount 3.0 ] ;
+    schema1:author wd:Q607588 ;
+    schema1:datePublished "2014-11-11"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780765377067" ;
+    schema1:name "The Three-Body Problem"@en ;
+    schema1:publisher "Macmillan" .
+
+isbn:9780795324970 a schema1:Book ;
+    jewel:hasGenre dbr:Extraterrestrial_life,
+        dbr:First_contact_\(science_fiction\),
+        dbr:Science_fiction,
+        dbr:Social_science_fiction,
+        dbr:Transhumanism ;
+    dcterms:creator wd:Q47087 ;
+    dcterms:description "In the Retro Hugo Award–nominated novel that inspired the Syfy miniseries, alien invaders bring peace to Earth—at a grave price: “A first-rate tour de force” (The New York Times). In the near future, enormous silver spaceships appear without warning over mankind’s largest cities. They belong to the Overlords, an alien race far superior to humanity in technological development. Their purpose is to dominate Earth. Their demands, however, are surprisingly benevolent: end war, poverty, and cruelt..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Childhood's End"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q47087 ;
+    schema1:datePublished "2012-11-30"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780795324970" ;
+    schema1:name "Childhood's End"@en ;
+    schema1:publisher "RosettaBooks" .
+
+isbn:9780804139021 a schema1:Book ;
+    jewel:hasGenre dbr:Hard_science_fiction,
+        dbr:Science_fiction,
+        dbr:Space_exploration ;
+    dcterms:creator wd:Q18590295 ;
+    dcterms:description "#1 NEW YORK TIMES BESTSELLER • “Brilliant . . . a celebration of human ingenuity [and] the purest example of real-science sci-fi for many years . . . utterly compelling.”—The Wall Street Journal The inspiration for the major motion picture Six days ago, astronaut Mark Watney became one of the first people to walk on Mars. Now, he’s sure he’ll be the first person to die there. After a dust storm nearly kills him and forces his crew to evacuate while thinking him dead, Mark finds himself strand..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Martian"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q18590295 ;
+    schema1:datePublished "2014-02-11"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780804139021" ;
+    schema1:name "The Martian"@en ;
+    schema1:publisher "Ballantine Books" .
+
+isbn:9780804190145 a schema1:Book ;
+    dcterms:creator wd:Q3732112 ;
+    dcterms:description "Nominated as one of America's best-loved novels by PBS's The Great American Read The worldwide bestseller--now a major motion picture directed by Steven Spielberg. In the year 2045, reality is an ugly place. The only time teenage Wade Watts really feels alive is when he's jacked into the virtual utopia known as the OASIS. Wade's devoted his life to studying the puzzles hidden within this world's digital confines--puzzles that are based on their creator's obsession with the pop culture of deca..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Ready Player One (Movie Tie-In)"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q3732112 ;
+    schema1:datePublished "2018-01-29"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9780804190145" ;
+    schema1:name "Ready Player One (Movie Tie-In)"@en ;
+    schema1:publisher "Ballantine Books" .
+
+isbn:9781101500422 a schema1:Book ;
+    jewel:hasGenre dbr:Military_science_fiction,
+        dbr:Science_fiction,
+        dbr:Social_science_fiction ;
+    dcterms:creator wd:Q123078 ;
+    dcterms:description "In Robert A. Heinlein’s controversial Hugo Award-winning bestseller, a recruit of the future goes through the toughest boot camp in the Universe—and into battle against mankind’s most alarming enemy... Johnnie Rico never really intended to join up—and definitely not the infantry. But now that he’s in the thick of it, trying to get through combat training harder than anything he could have imagined, he knows everyone in his unit is one bad move away from buying the farm in the interstellar war..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Starship Troopers"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 41.0 ] ;
+    schema1:author wd:Q123078 ;
+    schema1:datePublished "1987-05-15"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781101500422" ;
+    schema1:name "Starship Troopers"@en ;
+    schema1:publisher "Penguin" .
+
+isbn:9781429914710 a schema1:Book ;
+    jewel:hasGenre dbr:Military_science_fiction,
+        dbr:Science_fiction,
+        dbr:Space_opera ;
+    dcterms:creator wd:Q277308 ;
+    dcterms:description "Perfect for an entry-level sci-fi reader and the ideal addition to a veteran fan’s collection, John Scalzi's Old Man’s War will take audiences on a heart-stopping adventure into the far corners of the universe. John Perry did two things on his 75th birthday. First he visited his wife's grave. Then he joined the army. The good news is that humanity finally made it into interstellar space. The bad news is that planets fit to live on are scarce-and aliens willing to fight for them are common. Th..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Old Man's War"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.5 ;
+            schema1:reviewCount 81.0 ] ;
+    schema1:author wd:Q277308 ;
+    schema1:datePublished "2007-04-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781429914710" ;
+    schema1:name "Old Man's War"@en ;
+    schema1:publisher "Macmillan" .
+
+isbn:9781429915649 a schema1:Book ;
+    jewel:hasGenre dbr:Science_fiction,
+        dbr:Space_exploration,
+        dbr:Time_travel ;
+    dcterms:creator wd:Q257261 ;
+    dcterms:description "NEWBERY MEDAL WINNER • TIME MAGAZINE’S 100 BEST FANTASY BOOKS OF ALL TIME • NOW A MAJOR MOTION PICTURE FROM DISNEY Read the ground-breaking science fiction and fantasy classic that has delighted children for over 60 years! \"A Wrinkle in Time is one of my favorite books of all time. I've read it so often, I know it by heart.\" —Meg Cabot Late one night, three otherworldly creatures appear and sweep Meg Murry, her brother Charles Wallace, and their friend Calvin O'Keefe away on a mission to sa..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "A Wrinkle in Time"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 94.0 ] ;
+    schema1:author wd:Q257261 ;
+    schema1:datePublished "2010-04-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781429915649" ;
+    schema1:name "A Wrinkle in Time"@en ;
+    schema1:publisher "Farrar, Straus and Giroux (BYR)" .
+
+isbn:9781429963947 a schema1:Book ;
+    jewel:hasGenre dbr:Extraterrestrial_life,
+        dbr:First_contact_\(science_fiction\),
+        dbr:Science_fiction,
+        dbr:Social_science_fiction,
+        dbr:Space_exploration ;
+    dcterms:creator wd:Q217110 ;
+    dcterms:description "Speaker for the Dead, the second novel in Orson Scott Card's The Ender Saga, is the winner of the 1986 Nebula Award for Best Novel and the 1987 Hugo Award for Best Novel. In the aftermath of his terrible war, Ender Wiggin disappeared, and a powerful voice arose: The Speaker for the Dead, who told the true story of the Bugger War. Now, long years later, a second alien race has been discovered, but again the aliens' ways are strange and frightening...again, humans die. And it is only the Speake..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Speaker for the Dead"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 187.0 ] ;
+    schema1:author wd:Q217110 ;
+    schema1:datePublished "2009-11-30"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781429963947" ;
+    schema1:name "Speaker for the Dead"@en ;
+    schema1:publisher "Tor Books" .
+
+isbn:9781429981989 a schema1:Book ;
+    dcterms:creator wd:Q312405 ;
+    dcterms:description "Now with a new introduction for the Tor Essentials line, A Fire Upon the Deep is sure to bring a new generation of SF fans to Vinge's award-winning works. A Hugo Award-winning Novel! “Vinge is one of the best visionary writers of SF today.”-David Brin Thousands of years in the future, humanity is no longer alone in a universe where a mind's potential is determined by its location in space, from superintelligent entities in the Transcend, to the limited minds of the Unthinking Depths, where on..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "A Fire Upon The Deep"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.5 ;
+            schema1:reviewCount 10.0 ] ;
+    schema1:author wd:Q312405 ;
+    schema1:datePublished "2010-04-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781429981989" ;
+    schema1:name "A Fire Upon The Deep"@en ;
+    schema1:publisher "Tor Science Fiction" .
+
+isbn:9781438113845 a schema1:Book ;
+    dcterms:creator wd:Q40640 ;
+    dcterms:description "Presents a collection of critical essays about Fahrenheit 451 by Ray Bradbury."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Fahrenheit 451 - Ray Bradbury, New Edition"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q40640 ;
+    schema1:datePublished "2008-01-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781438113845" ;
+    schema1:name "Fahrenheit 451 - Ray Bradbury, New Edition"@en ;
+    schema1:publisher "Infobase Publishing" .
+
+isbn:9781444759006 a schema1:Book ;
+    jewel:hasGenre dbr:Dystopia,
+        dbr:Science_fiction ;
+    dcterms:creator wd:Q19665989 ;
+    dcterms:description "I am the Reaper and death is my shadow. Celebrating 10 years of Red Rising! This Hodderscape Vault Edition features a re-designed cover, beautiful foil design under the jacket, and brand new bonus content by Pierce Brown. THE FIRST BOOK IN THE NEW YORK TIMES BESTSELLING SERIES Darrow is a Helldiver. A pioneer of Mars. Born to slave beneath the earth so that one day, future generations might live above it. He is a Red - humankind's lowest caste. But he has something the Golds - the ruthless ru..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Red Rising"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 3.0 ] ;
+    schema1:author wd:Q19665989 ;
+    schema1:datePublished "2014-01-28"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781444759006" ;
+    schema1:name "Red Rising"@en ;
+    schema1:publisher "Hachette UK" .
+
+isbn:9781447297550 a schema1:Book ;
+    dcterms:creator wd:Q20630583 ;
+    dcterms:description "'Brilliant' – Lee Child, author of the Jack Reacher series. 'Masterful' – Harlan Coben, author of Run Away. Jason Dessen has been abducted. His life has been stolen. To get it back, he will go on a journey more wondrous and horrifying than anything he could have possibly imagined. Dark Matter is a relentlessly surprising alternate-universe sci-fi thriller from Blake Crouch. Now a major Apple TV+ series starring Joel Edgerton and Jennifer Connelly. 'Are you happy in your life?' Those are the l..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Dark Matter"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 5.0 ;
+            schema1:reviewCount 1.0 ] ;
+    schema1:author wd:Q20630583 ;
+    schema1:datePublished "2016-08-11"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781447297550" ;
+    schema1:name "Dark Matter"@en ;
+    schema1:publisher "Pan Macmillan" .
+
+isbn:9781451678192 a schema1:Book ;
+    jewel:hasGenre dbr:Apocalyptic_and_post-apocalyptic_fiction,
+        dbr:Extraterrestrial_life,
+        dbr:Science_fiction,
+        dbr:Social_science_fiction,
+        dbr:Space_exploration ;
+    dcterms:creator wd:Q40640 ;
+    dcterms:description "The tranquility of Mars is disrupted by humans who want to conquer space, colonize the planet, and escape a doomed Earth."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Martian Chronicles"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 5.0 ;
+            schema1:reviewCount 1.0 ] ;
+    schema1:author wd:Q40640 ;
+    schema1:datePublished "2012-04-17"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781451678192" ;
+    schema1:name "The Martian Chronicles"@en ;
+    schema1:publisher "Simon and Schuster" .
+
+isbn:9781473206069 a schema1:Book ;
+    jewel:hasGenre dbr:Science_fiction,
+        dbr:Social_science_fiction,
+        dbr:Technology ;
+    dcterms:creator wd:Q181659 ;
+    dcterms:description "One of the very best must-read novels of all time - with a new introduction by Roddy Doyle 'A well told tale signifying a good deal; one to be read again and again' THE TIMES 'The book I wish I had written ... It's so far away from my own imagination, I'd love to sit at my desk one day and discover that I could think and write like Ursula Le Guin' Roddy Doyle 'Le Guin is a writer of phenomenal power' OBSERVER 'There was a wall. It did not look important - even a child could climb it. But the ..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Dispossessed"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q181659 ;
+    schema1:datePublished "2015-09-30"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781473206069" ;
+    schema1:name "The Dispossessed"@en ;
+    schema1:publisher "Gateway" .
+
+isbn:9781497692350 a schema1:Book ;
+    jewel:hasGenre dbr:Extraterrestrial_life,
+        dbr:Military_science_fiction,
+        dbr:Science_fiction ;
+    dcterms:creator wd:Q347461 ;
+    dcterms:description "A soldier experiences the toll of interstellar war against a deadly alien foe in this Hugo and Nebula Award–winning science fiction masterpiece. In this novel, a landmark of science fiction that began as an MFA thesis for the Iowa Writers’ Workshop and went on to become an award-winning classic—inspiring a play, a graphic novel, and most recently an in-development film—man has taken to the stars, and soldiers fighting the wars of the future return to Earth forever alienated from their home. C..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Forever War"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 5.0 ;
+            schema1:reviewCount 1.0 ] ;
+    schema1:author wd:Q347461 ;
+    schema1:datePublished "2014-12-02"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781497692350" ;
+    schema1:name "The Forever War"@en ;
+    schema1:publisher "Open Road Media" .
+
+isbn:9781501172311 a schema1:Book ;
+    jewel:hasGenre dbr:Extraterrestrial_life,
+        dbr:First_contact_\(science_fiction\),
+        dbr:Science_fiction,
+        dbr:Space_exploration ;
+    dcterms:creator wd:Q410 ;
+    dcterms:description "Pulitzer Prize-winning author and astronomer Carl Sagan imagines the greatest adventure of all—the discovery of an advanced civilization in the depths of space. In December of 1999, a multinational team journeys out to the stars, to the most awesome encounter in human history. Who—or what—is out there? In Cosmos, Carl Sagan explained the universe. In Contact, he predicts its future—and our own."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Contact"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q410 ;
+    schema1:datePublished "2016-12-20"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781501172311" ;
+    schema1:name "Contact"@en ;
+    schema1:publisher "Simon and Schuster" .
+
+isbn:9781551994963 a schema1:Book ;
+    jewel:hasGenre dbr:Dystopia,
+        dbr:Social_science_fiction ;
+    dcterms:creator wd:Q183492 ;
+    dcterms:description "An instant classic and eerily prescient cultural phenomenon, from “the patron saint of feminist dystopian fiction” (New York Times). Now an award-winning Hulu series starring Elizabeth Moss. In this multi-award-winning, bestselling novel, Margaret Atwood has created a stunning Orwellian vision of the near future. This is the story of Offred, one of the unfortunate “Handmaids” under the new social order who have only one purpose: to breed. In Gilead, where women are prohibited from holding job..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Handmaid's Tale"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.0 ;
+            schema1:reviewCount 6.0 ] ;
+    schema1:author wd:Q183492 ;
+    schema1:datePublished "2010-12-10"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781551994963" ;
+    schema1:name "The Handmaid's Tale"@en ;
+    schema1:publisher "McClelland & Stewart" .
+
+isbn:9781567231465 a schema1:Book ;
+    dcterms:creator wd:Q6530 ;
+    dcterms:description "The first of Lem's novels to be published in americanca and still the best known. A scientist examining the ocean that covers the surface of the planet Solaris is forced to confront the incarnation of a painful, hitherto unconscious memory, inexplicably created by the ocean. An undisputed SF classic. Translated by Joanna Kilmartin and Steve Cox."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Solaris"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q6530 ;
+    schema1:datePublished "1998-01-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781567231465" ;
+    schema1:name "Solaris"@en .
+
+isbn:9781646680375 a schema1:Book ;
+    jewel:hasGenre dbr:Military_science_fiction,
+        dbr:Science_fiction,
+        dbr:Time_travel ;
+    dcterms:creator wd:Q3309228,
+        wd:Q49074 ;
+    dcterms:description "With Kurt Vonnegut’s seminal anti-war story, Slaughterhouse-Five, Eisner Award-winning writer Ryan North (Unbeatable Squirrel Girl) and Eisner Award-nominated artist Albert Monteys (Universe!) translate a literary classic into comic book form in the tradition of A Wrinkle in Time and Fight Club 2. Billy Pilgrim has read Kilgore Trout and opened a successful optometry business. Billy Pilgrim has built a loving family and witnessed the firebombing of Dresden. Billy Pilgrim has traveled to the p..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Slaughterhouse-Five"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q3309228,
+        wd:Q49074 ;
+    schema1:datePublished "2020-09-23"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781646680375" ;
+    schema1:name "Slaughterhouse-Five"@en ;
+    schema1:publisher "Boom! Studios" .
+
+isbn:9781786565631 a schema1:Book ;
+    dcterms:creator wd:Q42511 ;
+    dcterms:description "This eBook features the unabridged text of ‘The War of the Worlds’ from the bestselling edition of ‘The Complete Works of H. G. Wells’. Having established their name as the leading publisher of classic literature and art, Delphi Classics produce publications that are individually crafted with superior formatting, while introducing many rare texts for the first time in digital print. The Delphi Classics edition of Wells includes original annotations and illustrations relating to the life and w..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The War of the Worlds by H. G. Wells - Delphi Classics (Illustrated)"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q42511 ;
+    schema1:datePublished "2017-07-17"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781786565631" ;
+    schema1:name "The War of the Worlds by H. G. Wells - Delphi Classics (Illustrated)"@en ;
+    schema1:publisher "Delphi Classics" .
+
+isbn:9781921988752 a schema1:Book ;
+    dcterms:creator wd:Q228624 ;
+    dcterms:description "The astonishing best-seller is now a fantastic movie. Here is the original novel with new movie artwork on the cover. Set in a dark vision of the near future, a terrifying reality TV show is taking place. Twelve boys and twelve girls are forced to appear in a live event called The Hunger Games. There is only one rule: kill or be killed. When sixteen-year-old Katniss Everdeen steps forward to take her younger sisters place in the games, she sees it as a death sentence. But Katniss has been clo..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "The Hunger Games (movie tie-in)"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:aggregateRating [ a schema1:AggregateRating ;
+            schema1:ratingValue 4.5 ;
+            schema1:reviewCount 26.0 ] ;
+    schema1:author wd:Q228624 ;
+    schema1:datePublished "2008-01-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781921988752" ;
+    schema1:name "The Hunger Games (movie tie-in)"@en ;
+    schema1:publisher "Scholastic Australia" .
+
+isbn:9781984802781 a schema1:Book ;
+    jewel:hasGenre dbr:Extraterrestrial_life,
+        dbr:First_contact_\(science_fiction\),
+        dbr:Science_fiction,
+        dbr:Social_science_fiction ;
+    dcterms:creator wd:Q123078 ;
+    dcterms:description "Robert Heinlein's Hugo Award-winning all-time masterpiece, the brilliant novel that grew from a cult favorite to a bestseller to a science fiction classic. Raised by Martians on Mars, Valentine Michael Smith is a human who has never seen another member of his species. Sent to Earth, he is a stranger who must learn what it is to be a man. But his own beliefs and his powers far exceed the limits of humankind, and as he teaches them about grokking and water-sharing, he also inspires a transforma..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "Stranger in a Strange Land"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q123078 ;
+    schema1:datePublished "2018-07-31"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9781984802781" ;
+    schema1:name "Stranger in a Strange Land"@en ;
+    schema1:publisher "Penguin" .
+
+isbn:9789180949019 a schema1:Book ;
+    dcterms:creator wd:Q3335 ;
+    dcterms:description "George Orwell's 1984 is one of the most influential novels of the 20th century: a work of biting political satire, echoing the tumultuous years after World War II. In his previous work, Animal Farm [1945], Orwell had examined the mechanisms of Stalinism through an allegory of animals revolting against their human owner. In 1984 [1949], he extends the view into the future: The country of Oceania has implemented a society of control, hostile to freedom and humanity at all levels, especially in ..."@en ;
+    dcterms:language "en" ;
+    dcterms:subject dbr:Science_fiction ;
+    dcterms:title "1984"@en ;
+    schema1:about dbr:Science_fiction ;
+    schema1:author wd:Q3335 ;
+    schema1:datePublished "2024-01-01"^^xsd:date ;
+    schema1:inLanguage "en" ;
+    schema1:isbn "9789180949019" ;
+    schema1:name "1984"@en ;
+    schema1:publisher "Modernista" .
+
+dbr:Multiverse a skos:Concept ;
+    rdfs:comment "Key themes: infinite possibilities, alternate selves, choices and consequences, quantum physics"@en,
+        "Representative works: Dark Matter, The Long Earth, Everything Everywhere All at Once"@en ;
+    skos:altLabel "Alternate Realities"@en,
+        "Many-Worlds"@en,
+        "Parallel Dimensions"@en,
+        "Parallel Universes"@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:definition "Multiple parallel universes existing simultaneously, each with different possibilities and outcomes."@en ;
+    skos:narrower dbr:DimensionalTravel,
+        dbr:ParallelEarths,
+        dbr:QuantumRealities ;
+    skos:prefLabel "Multiverse"@en ;
+    skos:related dbr:AlternateHistory,
+        dbr:Time_travel .
+
+dbr:Nanotechnology a skos:Concept ;
+    rdfs:comment "Key themes: miniaturization, self-replication, grey goo scenario, medical applications"@en,
+        "Representative works: The Diamond Age, Prey, Blood Music"@en ;
+    skos:altLabel "Grey Goo"@en,
+        "Molecular Engineering"@en,
+        "Nanobots"@en,
+        "Nanotech"@en ;
+    skos:broader dbr:Technology ;
+    skos:definition "Manipulation of matter at the atomic and molecular scale for various applications."@en ;
+    skos:narrower dbr:MedicalNanobots,
+        dbr:MolecularAssembly,
+        dbr:SelfReplicatingMachines ;
+    skos:prefLabel "Nanotechnology"@en ;
+    skos:related dbr:Biotechnology,
+        dbr:Transhumanism .
+
+dbr:Postcyberpunk a skos:Concept ;
+    rdfs:comment "Key themes: technological optimism, social integration, cooperative solutions"@en,
+        "Representative works: Diamond Age, Accelerando"@en ;
+    skos:altLabel "Post-Cyberpunk"@en ;
+    skos:broader dbr:Cyberpunk ;
+    skos:definition "Evolution of cyberpunk with more optimistic views on technology's role in society."@en ;
+    skos:prefLabel "Postcyberpunk"@en ;
+    skos:related dbr:Transhumanism .
+
+dbr:Steampunk a skos:Concept ;
+    rdfs:comment "Key themes: Victorian era, steam power, anachronistic technology"@en,
+        "Representative works: The Difference Engine, Leviathan"@en ;
+    skos:altLabel "Steam punk"@en,
+        "Victorian SF"@en ;
+    skos:broader dbr:Cyberpunk ;
+    skos:definition "Alternate history with Victorian-era aesthetics and steam-powered technology."@en ;
+    skos:prefLabel "Steampunk"@en ;
+    skos:related dbr:AlternateHistory .
+
+dbr:Technological_singularity a skos:Concept ;
+    rdfs:comment "Key themes: exponential growth, unpredictability, human obsolescence, transcendence"@en,
+        "Representative works: Accelerando, The Quantum Thief, Her"@en ;
+    skos:altLabel "AI Singularity"@en,
+        "Intelligence Explosion"@en,
+        "The Singularity"@en ;
+    skos:broader dbr:Artificial_intelligence ;
+    skos:definition "Point where AI surpasses human intelligence, leading to rapid, unpredictable technological change."@en ;
+    skos:narrower dbr:IntelligenceExplosion,
+        dbr:Superintelligence ;
+    skos:prefLabel "Technological Singularity"@en ;
+    skos:related dbr:ExistentialRisk,
+        dbr:PostScarcity,
+        dbr:Transhumanism .
+
+dbr:Biopunk a skos:Concept ;
+    rdfs:comment "Key themes: biohacking, genetic modification, corporate bio-control"@en,
+        "Representative works: Oryx and Crake, The Windup Girl"@en ;
+    skos:altLabel "Bio-punk"@en,
+        "Biological Cyberpunk"@en ;
+    skos:broader dbr:Cyberpunk ;
+    skos:definition "Focuses on biotechnology, genetic engineering, and biological hacking."@en ;
+    skos:prefLabel "Biopunk"@en ;
+    skos:related dbr:Biotechnology,
+        dbr:Genetic_engineering .
+
+dbr:Climate_fiction a skos:Concept ;
+    rdfs:comment "Key themes: climate change, environmental collapse, resource wars, adaptation, extinction"@en,
+        "Representative works: The Water Knife, The Ministry for the Future, Parable of the Sower"@en ;
+    skos:altLabel "Cli-Fi"@en,
+        "Eco-Fiction"@en,
+        "Environmental SF"@en ;
+    skos:broader dbr:Dystopia ;
+    skos:definition "Stories centered on climate change, environmental catastrophe, and ecological collapse."@en ;
+    skos:narrower dbr:ClimateRefugees,
+        dbr:EcoApocalypse,
+        dbr:Geoengineering ;
+    skos:prefLabel "Climate Fiction"@en ;
+    skos:related dbr:Apocalyptic_and_post-apocalyptic_fiction,
+        dbr:EnvironmentalDystopia .
+
+dbr:Biotechnology a skos:Concept ;
+    rdfs:comment "Key themes: biological manipulation, ethics, evolution"@en ;
+    skos:altLabel "Biological Technology"@en,
+        "Biotech"@en ;
+    skos:broader dbr:Technology ;
+    skos:definition "Application of biological processes and organisms for technological purposes."@en ;
+    skos:narrower dbr:Cloning,
+        dbr:Genetic_engineering ;
+    skos:prefLabel "Biotechnology"@en ;
+    skos:related dbr:Transhumanism .
+
+dbr:Virtual_reality a skos:Concept ;
+    rdfs:comment "Key themes: reality vs simulation, escapism, digital identity, consciousness transfer"@en,
+        "Representative works: Snow Crash, Ready Player One, The Matrix"@en ;
+    skos:altLabel "Cyberspace"@en,
+        "Metaverse"@en,
+        "Simulated Reality"@en,
+        "The Matrix"@en,
+        "VR"@en ;
+    skos:broader dbr:Technology ;
+    skos:definition "Immersive digital worlds where the boundary between real and virtual dissolves."@en ;
+    skos:narrower dbr:AugmentedReality,
+        dbr:FullImmersionVr,
+        dbr:SimulationHypothesis ;
+    skos:prefLabel "Virtual Reality"@en ;
+    skos:related dbr:Artificial_intelligence,
+        dbr:Cyberpunk .
+
+dbr:Genetic_engineering a skos:Concept ;
+    rdfs:comment "Key themes: playing god, unintended consequences, genetic discrimination, evolution"@en,
+        "Representative works: Jurassic Park, Gattaca, Brave New World"@en ;
+    skos:altLabel "Bioengineering"@en,
+        "Designer Babies"@en,
+        "Gene Editing"@en,
+        "Gene Modification"@en ;
+    skos:broader dbr:Biotechnology ;
+    skos:definition "Manipulation of DNA to create modified organisms, cure diseases, or enhance humans."@en ;
+    skos:narrower dbr:Cloning,
+        dbr:GeneTherapy,
+        dbr:GeneticEnhancement ;
+    skos:prefLabel "Genetic Engineering"@en ;
+    skos:related dbr:Biopunk,
+        dbr:Transhumanism .
+
+dbr:Time_travel a skos:Concept ;
+    rdfs:comment "Key themes: paradoxes, changing the past, causality, temporal ethics, butterfly effect"@en,
+        "Representative works: The Time Machine, Slaughterhouse-Five, 11/22/63"@en ;
+    skos:altLabel "Chrononaut"@en,
+        "Temporal Displacement"@en,
+        "Time Tourism"@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:definition "Movement between different points in time, exploring paradoxes, causality, and alternate timelines."@en ;
+    skos:narrower dbr:AlternateTimeline,
+        dbr:TemporalParadox,
+        dbr:TimeLoop ;
+    skos:prefLabel "Time Travel"@en ;
+    skos:related dbr:AlternateHistory,
+        dbr:Multiverse .
+
+dbr:Apocalyptic_and_post-apocalyptic_fiction a skos:Concept ;
+    rdfs:comment "Key themes: survival, rebuilding, human nature, resource scarcity, societal breakdown"@en,
+        "Representative works: The Road, Station Eleven, Mad Max"@en ;
+    skos:altLabel "After the Fall"@en,
+        "End Times"@en,
+        "Post-Apocalypse"@en ;
+    skos:broader dbr:Dystopia ;
+    skos:definition "Stories set after civilization collapse, focusing on survival, adaptation, and rebuilding."@en ;
+    skos:narrower dbr:EnvironmentalCollapse,
+        dbr:NuclearHolocaust,
+        dbr:PandemicApocalypse,
+        dbr:ZombieApocalypse ;
+    skos:prefLabel "Post-Apocalyptic"@en ;
+    skos:related dbr:Climate_fiction,
+        dbr:SurvivalFiction .
+
+dbr:Military_science_fiction a skos:Concept ;
+    rdfs:comment "Key themes: combat, duty, sacrifice, war ethics, military culture"@en,
+        "Representative works: Starship Troopers, Ender's Game, The Forever War"@en ;
+    skos:altLabel "MilSF"@en,
+        "Military SF"@en,
+        "Space Marines"@en,
+        "War in Space"@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:definition "Warfare in futuristic settings, focusing on soldiers, tactics, and military technology."@en ;
+    skos:narrower dbr:MilitaryStrategy,
+        dbr:PoweredArmor,
+        dbr:SpaceBattles ;
+    skos:prefLabel "Military Science Fiction"@en ;
+    skos:related dbr:Extraterrestrial_life,
+        dbr:Space_opera .
+
+dbr:Hard_science_fiction a skos:Concept ;
+    rdfs:comment "Key themes: scientific rigor, problem-solving, realistic technology, physics, engineering"@en,
+        "Representative works: The Martian, Project Hail Mary, Rendezvous with Rama"@en ;
+    skos:altLabel "Hard SF"@en,
+        "Technical SF"@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:definition "Emphasizes scientific accuracy and technical details, grounded in real physics and engineering."@en ;
+    skos:prefLabel "Hard Science Fiction"@en ;
+    skos:related dbr:First_contact_\(science_fiction\),
+        dbr:Space_exploration .
+
+dbr:Artificial_intelligence a skos:Concept ;
+    rdfs:comment "Key themes: consciousness, sentience, AI rights, human-AI relations, machine learning"@en,
+        "Representative works: I, Robot, Do Androids Dream of Electric Sheep?, Ex Machina"@en ;
+    skos:altLabel "AI"@en,
+        "Machine Intelligence"@en,
+        "Synthetic Intelligence"@en,
+        "Thinking Machines"@en ;
+    skos:broader dbr:Technology ;
+    skos:definition "Explores consciousness, sentience, ethics, and rights of artificial beings."@en ;
+    skos:narrower dbr:AiSingularity,
+        dbr:NeuralNetworks,
+        dbr:RobotConsciousness ;
+    skos:prefLabel "Artificial Intelligence"@en ;
+    skos:related dbr:Cyberpunk,
+        dbr:Technological_singularity,
+        dbr:Transhumanism .
+
+dbr:Transhumanism a skos:Concept ;
+    rdfs:comment "Key themes: enhancement, immortality, identity, ethics of modification, evolution"@en,
+        "Representative works: Altered Carbon, Ghost in the Shell, Neuromancer"@en ;
+    skos:altLabel "Human 2.0"@en,
+        "Human Enhancement"@en,
+        "Posthumanism"@en ;
+    skos:broader dbr:Technology ;
+    skos:definition "Human enhancement through technology to transcend biological limitations."@en ;
+    skos:narrower dbr:CyberneticAugmentation,
+        dbr:GeneticEnhancement,
+        dbr:LifeExtension,
+        dbr:MindUploading ;
+    skos:prefLabel "Transhumanism"@en ;
+    skos:related dbr:Artificial_intelligence,
+        dbr:Cyberpunk,
+        dbr:Genetic_engineering .
+
+dbr:Cyberpunk a skos:Concept ;
+    rdfs:comment "Key themes: corporate control, hacking, cyberspace, urban decay, body modification"@en,
+        "Representative works: Neuromancer, Snow Crash, Altered Carbon"@en ;
+    skos:altLabel "Cyber punk"@en,
+        "Digital Dystopia"@en,
+        "Tech Noir"@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:definition "High tech and low life; features hackers, AI, megacorporations, and urban dystopia."@en ;
+    skos:narrower dbr:Biopunk,
+        dbr:Postcyberpunk,
+        dbr:Steampunk ;
+    skos:prefLabel "Cyberpunk"@en ;
+    skos:related dbr:Artificial_intelligence,
+        dbr:Dystopia,
+        dbr:Transhumanism,
+        dbr:Virtual_reality .
+
+dbr:Space_opera a skos:Concept ;
+    rdfs:comment "Key themes: galactic empires, space battles, heroic quests, alien cultures, destiny"@en,
+        "Representative works: Dune, Foundation, Hyperion"@en ;
+    skos:altLabel "Galactic Empire"@en,
+        "Space Adventure"@en,
+        "Space Fantasy"@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:definition "Epic adventures in space featuring interstellar travel, alien civilizations, and galactic conflicts."@en ;
+    skos:narrower dbr:MilitarySpaceOpera,
+        dbr:PlanetaryRomance ;
+    skos:prefLabel "Space Opera"@en ;
+    skos:related dbr:Extraterrestrial_life,
+        dbr:FasterThanLight,
+        dbr:Space_exploration .
+
+dbr:Dystopia a skos:Concept ;
+    rdfs:comment "Key themes: surveillance, oppression, conformity, rebellion, thought control"@en,
+        "Representative works: 1984, Brave New World, The Handmaid's Tale"@en ;
+    skos:altLabel "Anti-utopia"@en,
+        "Dystopia"@en,
+        "Negative Utopia"@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:definition "Depicts oppressive societies, totalitarian governments, and loss of individual freedom."@en ;
+    skos:narrower dbr:Apocalyptic_and_post-apocalyptic_fiction,
+        dbr:EnvironmentalDystopia,
+        dbr:Totalitarian ;
+    skos:prefLabel "Dystopian Fiction"@en ;
+    skos:related dbr:Climate_fiction,
+        dbr:Cyberpunk,
+        dbr:Social_science_fiction .
+
+dbr:Space_exploration a skos:Concept ;
+    rdfs:comment "Key themes: colonization, isolation, survival in space, new frontiers, wonder"@en,
+        "Representative works: The Martian, 2001: A Space Odyssey, Interstellar"@en ;
+    skos:altLabel "Deep Space"@en,
+        "Interstellar Travel"@en,
+        "Space Colonization"@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:definition "Human expansion into space, colonization of new worlds, and discovery of the unknown."@en ;
+    skos:narrower dbr:GenerationShips,
+        dbr:MarsColonization,
+        dbr:Terraforming ;
+    skos:prefLabel "Space Exploration"@en ;
+    skos:related dbr:First_contact_\(science_fiction\),
+        dbr:Hard_science_fiction,
+        dbr:Space_opera .
+
+dbr:Technology a skos:Concept ;
+    rdfs:comment "Key themes: innovation, progress, unintended consequences"@en ;
+    skos:altLabel "Tech Themes"@en,
+        "Technological Concepts"@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:definition "Overarching themes related to technology and its impact on humanity."@en ;
+    skos:narrower dbr:Artificial_intelligence,
+        dbr:Nanotechnology,
+        dbr:Transhumanism,
+        dbr:Virtual_reality ;
+    skos:prefLabel "Technology Themes"@en .
+
+dbr:First_contact_\(science_fiction\) a skos:Concept ;
+    rdfs:comment "Key themes: communication barriers, cultural differences, fear of unknown, diplomacy"@en,
+        "Representative works: Contact, Arrival, The Three-Body Problem"@en ;
+    skos:altLabel "Alien Contact"@en,
+        "SETI"@en,
+        "Xenological Encounter"@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:definition "Humanity's first encounter with extraterrestrial intelligence and its consequences."@en ;
+    skos:narrower dbr:AlienInvasion,
+        dbr:PeacefulContact,
+        dbr:Seti ;
+    skos:prefLabel "First Contact"@en ;
+    skos:related dbr:Communication,
+        dbr:Extraterrestrial_life,
+        dbr:Xenobiology .
+
+dbr:Extraterrestrial_life a skos:Concept ;
+    rdfs:comment "Key themes: otherness, communication, cultural clash, coexistence, xenophobia"@en,
+        "Representative works: The Left Hand of Darkness, Solaris, The Expanse"@en ;
+    skos:altLabel "ET"@en,
+        "Extraterrestrial Life"@en,
+        "Non-Human Intelligence"@en,
+        "Xenocultures"@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:definition "Non-human intelligent species with their own cultures, technologies, and worldviews."@en ;
+    skos:narrower dbr:AlienInvasion,
+        dbr:AncientAliens,
+        dbr:BenevolentAliens ;
+    skos:prefLabel "Alien Civilizations"@en ;
+    skos:related dbr:First_contact_\(science_fiction\),
+        dbr:Space_opera,
+        dbr:Xenobiology .
+
+dbr:Social_science_fiction a skos:Concept ;
+    rdfs:comment "Key themes: gender, society, politics, culture, identity"@en,
+        "Representative works: The Left Hand of Darkness, The Dispossessed, The Handmaid's Tale"@en ;
+    skos:altLabel "Anthropological SF"@en,
+        "Feminist SF"@en,
+        "Sociological SF"@en,
+        "Soft SF"@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:definition "Explores social structures, gender, politics, cultural anthropology, and human relationships."@en ;
+    skos:narrower dbr:FeministScifi,
+        dbr:GenderStudiesScifi,
+        dbr:PoliticalScifi ;
+    skos:prefLabel "Social Science Fiction"@en ;
+    skos:related dbr:Dystopia,
+        dbr:Extraterrestrial_life .
+
+dbr:Science_fiction a skos:Concept ;
+    rdfs:comment "Representative works: Foundation, Dune, 1984"@en ;
+    skos:altLabel "SF"@en,
+        "Sci-Fi"@en,
+        "Speculative Fiction"@en ;
+    skos:definition "Genre exploring imaginative and futuristic concepts based on science and technology."@en ;
+    skos:narrower dbr:Cyberpunk,
+        dbr:Dystopia,
+        dbr:First_contact_\(science_fiction\),
+        dbr:Hard_science_fiction,
+        dbr:Military_science_fiction,
+        dbr:Social_science_fiction,
+        dbr:Space_exploration,
+        dbr:Space_opera,
+        dbr:Time_travel ;
+    skos:prefLabel "Science Fiction"@en ;
+    skos:related dbr:Fantasy,
+        dbr:Horror .
+

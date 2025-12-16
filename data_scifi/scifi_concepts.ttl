@@ -1,0 +1,351 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+# --- Concept: Science Fiction ---
+dbr:Science_fiction a skos:Concept ;
+    skos:prefLabel "Science Fiction"@en ;
+    skos:altLabel "SF"@en, "Sci-Fi"@en, "Speculative Fiction"@en ;
+    skos:definition "Genre exploring imaginative and futuristic concepts based on science and technology."@en ;
+    skos:narrower dbr:Cyberpunk ;
+    skos:narrower dbr:Dystopia ;
+    skos:narrower dbr:Space_opera ;
+    skos:narrower dbr:Hard_science_fiction ;
+    skos:narrower dbr:Time_travel ;
+    skos:narrower dbr:First_contact_\(science_fiction\) ;
+    skos:narrower dbr:Space_exploration ;
+    skos:narrower dbr:Military_science_fiction ;
+    skos:narrower dbr:Social_science_fiction ;
+    skos:related dbr:Fantasy ;
+    skos:related dbr:Horror ;
+    rdfs:comment "Representative works: Foundation, Dune, 1984"@en .
+
+# --- Concept: Cyberpunk ---
+dbr:Cyberpunk a skos:Concept ;
+    skos:prefLabel "Cyberpunk"@en ;
+    skos:altLabel "Cyber punk"@en, "Tech Noir"@en, "Digital Dystopia"@en ;
+    skos:definition "High tech and low life; features hackers, AI, megacorporations, and urban dystopia."@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:narrower dbr:Postcyberpunk ;
+    skos:narrower dbr:Biopunk ;
+    skos:narrower dbr:Steampunk ;
+    skos:related dbr:Dystopia ;
+    skos:related dbr:Artificial_intelligence ;
+    skos:related dbr:Virtual_reality ;
+    skos:related dbr:Transhumanism ;
+    rdfs:comment "Key themes: corporate control, hacking, cyberspace, urban decay, body modification"@en ;
+    rdfs:comment "Representative works: Neuromancer, Snow Crash, Altered Carbon"@en .
+
+# --- Concept: Dystopian Fiction ---
+dbr:Dystopia a skos:Concept ;
+    skos:prefLabel "Dystopian Fiction"@en ;
+    skos:altLabel "Dystopia"@en, "Anti-utopia"@en, "Negative Utopia"@en ;
+    skos:definition "Depicts oppressive societies, totalitarian governments, and loss of individual freedom."@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:narrower dbr:Totalitarian ;
+    skos:narrower dbr:Apocalyptic_and_post-apocalyptic_fiction ;
+    skos:narrower dbr:EnvironmentalDystopia ;
+    skos:related dbr:Cyberpunk ;
+    skos:related dbr:Social_science_fiction ;
+    skos:related dbr:Climate_fiction ;
+    rdfs:comment "Key themes: surveillance, oppression, conformity, rebellion, thought control"@en ;
+    rdfs:comment "Representative works: 1984, Brave New World, The Handmaid's Tale"@en .
+
+# --- Concept: Space Opera ---
+dbr:Space_opera a skos:Concept ;
+    skos:prefLabel "Space Opera"@en ;
+    skos:altLabel "Galactic Empire"@en, "Space Fantasy"@en, "Space Adventure"@en ;
+    skos:definition "Epic adventures in space featuring interstellar travel, alien civilizations, and galactic conflicts."@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:narrower dbr:MilitarySpaceOpera ;
+    skos:narrower dbr:PlanetaryRomance ;
+    skos:related dbr:Space_exploration ;
+    skos:related dbr:Extraterrestrial_life ;
+    skos:related dbr:FasterThanLight ;
+    rdfs:comment "Key themes: galactic empires, space battles, heroic quests, alien cultures, destiny"@en ;
+    rdfs:comment "Representative works: Dune, Foundation, Hyperion"@en .
+
+# --- Concept: Hard Science Fiction ---
+dbr:Hard_science_fiction a skos:Concept ;
+    skos:prefLabel "Hard Science Fiction"@en ;
+    skos:altLabel "Hard SF"@en, "Technical SF"@en ;
+    skos:definition "Emphasizes scientific accuracy and technical details, grounded in real physics and engineering."@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:related dbr:Space_exploration ;
+    skos:related dbr:First_contact_\(science_fiction\) ;
+    rdfs:comment "Key themes: scientific rigor, problem-solving, realistic technology, physics, engineering"@en ;
+    rdfs:comment "Representative works: The Martian, Project Hail Mary, Rendezvous with Rama"@en .
+
+# --- Concept: Artificial Intelligence ---
+dbr:Artificial_intelligence a skos:Concept ;
+    skos:prefLabel "Artificial Intelligence"@en ;
+    skos:altLabel "AI"@en, "Machine Intelligence"@en, "Synthetic Intelligence"@en, "Thinking Machines"@en ;
+    skos:definition "Explores consciousness, sentience, ethics, and rights of artificial beings."@en ;
+    skos:broader dbr:Technology ;
+    skos:narrower dbr:RobotConsciousness ;
+    skos:narrower dbr:AiSingularity ;
+    skos:narrower dbr:NeuralNetworks ;
+    skos:related dbr:Cyberpunk ;
+    skos:related dbr:Transhumanism ;
+    skos:related dbr:Technological_singularity ;
+    rdfs:comment "Key themes: consciousness, sentience, AI rights, human-AI relations, machine learning"@en ;
+    rdfs:comment "Representative works: I, Robot, Do Androids Dream of Electric Sheep?, Ex Machina"@en .
+
+# --- Concept: Time Travel ---
+dbr:Time_travel a skos:Concept ;
+    skos:prefLabel "Time Travel"@en ;
+    skos:altLabel "Temporal Displacement"@en, "Chrononaut"@en, "Time Tourism"@en ;
+    skos:definition "Movement between different points in time, exploring paradoxes, causality, and alternate timelines."@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:narrower dbr:TemporalParadox ;
+    skos:narrower dbr:AlternateTimeline ;
+    skos:narrower dbr:TimeLoop ;
+    skos:related dbr:AlternateHistory ;
+    skos:related dbr:Multiverse ;
+    rdfs:comment "Key themes: paradoxes, changing the past, causality, temporal ethics, butterfly effect"@en ;
+    rdfs:comment "Representative works: The Time Machine, Slaughterhouse-Five, 11/22/63"@en .
+
+# --- Concept: Post-Apocalyptic ---
+dbr:Apocalyptic_and_post-apocalyptic_fiction a skos:Concept ;
+    skos:prefLabel "Post-Apocalyptic"@en ;
+    skos:altLabel "Post-Apocalypse"@en, "After the Fall"@en, "End Times"@en ;
+    skos:definition "Stories set after civilization collapse, focusing on survival, adaptation, and rebuilding."@en ;
+    skos:broader dbr:Dystopia ;
+    skos:narrower dbr:NuclearHolocaust ;
+    skos:narrower dbr:PandemicApocalypse ;
+    skos:narrower dbr:EnvironmentalCollapse ;
+    skos:narrower dbr:ZombieApocalypse ;
+    skos:related dbr:SurvivalFiction ;
+    skos:related dbr:Climate_fiction ;
+    rdfs:comment "Key themes: survival, rebuilding, human nature, resource scarcity, societal breakdown"@en ;
+    rdfs:comment "Representative works: The Road, Station Eleven, Mad Max"@en .
+
+# --- Concept: First Contact ---
+dbr:First_contact_\(science_fiction\) a skos:Concept ;
+    skos:prefLabel "First Contact"@en ;
+    skos:altLabel "Alien Contact"@en, "Xenological Encounter"@en, "SETI"@en ;
+    skos:definition "Humanity's first encounter with extraterrestrial intelligence and its consequences."@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:narrower dbr:Seti ;
+    skos:narrower dbr:AlienInvasion ;
+    skos:narrower dbr:PeacefulContact ;
+    skos:related dbr:Extraterrestrial_life ;
+    skos:related dbr:Xenobiology ;
+    skos:related dbr:Communication ;
+    rdfs:comment "Key themes: communication barriers, cultural differences, fear of unknown, diplomacy"@en ;
+    rdfs:comment "Representative works: Contact, Arrival, The Three-Body Problem"@en .
+
+# --- Concept: Transhumanism ---
+dbr:Transhumanism a skos:Concept ;
+    skos:prefLabel "Transhumanism"@en ;
+    skos:altLabel "Human Enhancement"@en, "Posthumanism"@en, "Human 2.0"@en ;
+    skos:definition "Human enhancement through technology to transcend biological limitations."@en ;
+    skos:broader dbr:Technology ;
+    skos:narrower dbr:GeneticEnhancement ;
+    skos:narrower dbr:CyberneticAugmentation ;
+    skos:narrower dbr:MindUploading ;
+    skos:narrower dbr:LifeExtension ;
+    skos:related dbr:Artificial_intelligence ;
+    skos:related dbr:Cyberpunk ;
+    skos:related dbr:Genetic_engineering ;
+    rdfs:comment "Key themes: enhancement, immortality, identity, ethics of modification, evolution"@en ;
+    rdfs:comment "Representative works: Altered Carbon, Ghost in the Shell, Neuromancer"@en .
+
+# --- Concept: Space Exploration ---
+dbr:Space_exploration a skos:Concept ;
+    skos:prefLabel "Space Exploration"@en ;
+    skos:altLabel "Interstellar Travel"@en, "Deep Space"@en, "Space Colonization"@en ;
+    skos:definition "Human expansion into space, colonization of new worlds, and discovery of the unknown."@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:narrower dbr:MarsColonization ;
+    skos:narrower dbr:GenerationShips ;
+    skos:narrower dbr:Terraforming ;
+    skos:related dbr:Hard_science_fiction ;
+    skos:related dbr:Space_opera ;
+    skos:related dbr:First_contact_\(science_fiction\) ;
+    rdfs:comment "Key themes: colonization, isolation, survival in space, new frontiers, wonder"@en ;
+    rdfs:comment "Representative works: The Martian, 2001: A Space Odyssey, Interstellar"@en .
+
+# --- Concept: Genetic Engineering ---
+dbr:Genetic_engineering a skos:Concept ;
+    skos:prefLabel "Genetic Engineering"@en ;
+    skos:altLabel "Bioengineering"@en, "Gene Modification"@en, "Designer Babies"@en, "Gene Editing"@en ;
+    skos:definition "Manipulation of DNA to create modified organisms, cure diseases, or enhance humans."@en ;
+    skos:broader dbr:Biotechnology ;
+    skos:narrower dbr:Cloning ;
+    skos:narrower dbr:GeneTherapy ;
+    skos:narrower dbr:GeneticEnhancement ;
+    skos:related dbr:Transhumanism ;
+    skos:related dbr:Biopunk ;
+    rdfs:comment "Key themes: playing god, unintended consequences, genetic discrimination, evolution"@en ;
+    rdfs:comment "Representative works: Jurassic Park, Gattaca, Brave New World"@en .
+
+# --- Concept: Virtual Reality ---
+dbr:Virtual_reality a skos:Concept ;
+    skos:prefLabel "Virtual Reality"@en ;
+    skos:altLabel "VR"@en, "Cyberspace"@en, "Metaverse"@en, "Simulated Reality"@en, "The Matrix"@en ;
+    skos:definition "Immersive digital worlds where the boundary between real and virtual dissolves."@en ;
+    skos:broader dbr:Technology ;
+    skos:narrower dbr:FullImmersionVr ;
+    skos:narrower dbr:AugmentedReality ;
+    skos:narrower dbr:SimulationHypothesis ;
+    skos:related dbr:Cyberpunk ;
+    skos:related dbr:Artificial_intelligence ;
+    rdfs:comment "Key themes: reality vs simulation, escapism, digital identity, consciousness transfer"@en ;
+    rdfs:comment "Representative works: Snow Crash, Ready Player One, The Matrix"@en .
+
+# --- Concept: Alien Civilizations ---
+dbr:Extraterrestrial_life a skos:Concept ;
+    skos:prefLabel "Alien Civilizations"@en ;
+    skos:altLabel "Extraterrestrial Life"@en, "Xenocultures"@en, "ET"@en, "Non-Human Intelligence"@en ;
+    skos:definition "Non-human intelligent species with their own cultures, technologies, and worldviews."@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:narrower dbr:AlienInvasion ;
+    skos:narrower dbr:BenevolentAliens ;
+    skos:narrower dbr:AncientAliens ;
+    skos:related dbr:First_contact_\(science_fiction\) ;
+    skos:related dbr:Xenobiology ;
+    skos:related dbr:Space_opera ;
+    rdfs:comment "Key themes: otherness, communication, cultural clash, coexistence, xenophobia"@en ;
+    rdfs:comment "Representative works: The Left Hand of Darkness, Solaris, The Expanse"@en .
+
+# --- Concept: Military Science Fiction ---
+dbr:Military_science_fiction a skos:Concept ;
+    skos:prefLabel "Military Science Fiction"@en ;
+    skos:altLabel "MilSF"@en, "Space Marines"@en, "Military SF"@en, "War in Space"@en ;
+    skos:definition "Warfare in futuristic settings, focusing on soldiers, tactics, and military technology."@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:narrower dbr:SpaceBattles ;
+    skos:narrower dbr:PoweredArmor ;
+    skos:narrower dbr:MilitaryStrategy ;
+    skos:related dbr:Space_opera ;
+    skos:related dbr:Extraterrestrial_life ;
+    rdfs:comment "Key themes: combat, duty, sacrifice, war ethics, military culture"@en ;
+    rdfs:comment "Representative works: Starship Troopers, Ender's Game, The Forever War"@en .
+
+# --- Concept: Technological Singularity ---
+dbr:Technological_singularity a skos:Concept ;
+    skos:prefLabel "Technological Singularity"@en ;
+    skos:altLabel "AI Singularity"@en, "Intelligence Explosion"@en, "The Singularity"@en ;
+    skos:definition "Point where AI surpasses human intelligence, leading to rapid, unpredictable technological change."@en ;
+    skos:broader dbr:Artificial_intelligence ;
+    skos:narrower dbr:IntelligenceExplosion ;
+    skos:narrower dbr:Superintelligence ;
+    skos:related dbr:Transhumanism ;
+    skos:related dbr:PostScarcity ;
+    skos:related dbr:ExistentialRisk ;
+    rdfs:comment "Key themes: exponential growth, unpredictability, human obsolescence, transcendence"@en ;
+    rdfs:comment "Representative works: Accelerando, The Quantum Thief, Her"@en .
+
+# --- Concept: Climate Fiction ---
+dbr:Climate_fiction a skos:Concept ;
+    skos:prefLabel "Climate Fiction"@en ;
+    skos:altLabel "Cli-Fi"@en, "Environmental SF"@en, "Eco-Fiction"@en ;
+    skos:definition "Stories centered on climate change, environmental catastrophe, and ecological collapse."@en ;
+    skos:broader dbr:Dystopia ;
+    skos:narrower dbr:EcoApocalypse ;
+    skos:narrower dbr:ClimateRefugees ;
+    skos:narrower dbr:Geoengineering ;
+    skos:related dbr:Apocalyptic_and_post-apocalyptic_fiction ;
+    skos:related dbr:EnvironmentalDystopia ;
+    rdfs:comment "Key themes: climate change, environmental collapse, resource wars, adaptation, extinction"@en ;
+    rdfs:comment "Representative works: The Water Knife, The Ministry for the Future, Parable of the Sower"@en .
+
+# --- Concept: Multiverse ---
+dbr:Multiverse a skos:Concept ;
+    skos:prefLabel "Multiverse"@en ;
+    skos:altLabel "Parallel Universes"@en, "Alternate Realities"@en, "Many-Worlds"@en, "Parallel Dimensions"@en ;
+    skos:definition "Multiple parallel universes existing simultaneously, each with different possibilities and outcomes."@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:narrower dbr:ParallelEarths ;
+    skos:narrower dbr:QuantumRealities ;
+    skos:narrower dbr:DimensionalTravel ;
+    skos:related dbr:Time_travel ;
+    skos:related dbr:AlternateHistory ;
+    rdfs:comment "Key themes: infinite possibilities, alternate selves, choices and consequences, quantum physics"@en ;
+    rdfs:comment "Representative works: Dark Matter, The Long Earth, Everything Everywhere All at Once"@en .
+
+# --- Concept: Nanotechnology ---
+dbr:Nanotechnology a skos:Concept ;
+    skos:prefLabel "Nanotechnology"@en ;
+    skos:altLabel "Molecular Engineering"@en, "Nanobots"@en, "Nanotech"@en, "Grey Goo"@en ;
+    skos:definition "Manipulation of matter at the atomic and molecular scale for various applications."@en ;
+    skos:broader dbr:Technology ;
+    skos:narrower dbr:MedicalNanobots ;
+    skos:narrower dbr:SelfReplicatingMachines ;
+    skos:narrower dbr:MolecularAssembly ;
+    skos:related dbr:Transhumanism ;
+    skos:related dbr:Biotechnology ;
+    rdfs:comment "Key themes: miniaturization, self-replication, grey goo scenario, medical applications"@en ;
+    rdfs:comment "Representative works: The Diamond Age, Prey, Blood Music"@en .
+
+# --- Concept: Social Science Fiction ---
+dbr:Social_science_fiction a skos:Concept ;
+    skos:prefLabel "Social Science Fiction"@en ;
+    skos:altLabel "Soft SF"@en, "Sociological SF"@en, "Anthropological SF"@en, "Feminist SF"@en ;
+    skos:definition "Explores social structures, gender, politics, cultural anthropology, and human relationships."@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:narrower dbr:FeministScifi ;
+    skos:narrower dbr:GenderStudiesScifi ;
+    skos:narrower dbr:PoliticalScifi ;
+    skos:related dbr:Dystopia ;
+    skos:related dbr:Extraterrestrial_life ;
+    rdfs:comment "Key themes: gender, society, politics, culture, identity"@en ;
+    rdfs:comment "Representative works: The Left Hand of Darkness, The Dispossessed, The Handmaid's Tale"@en .
+
+# --- Concept: Technology Themes ---
+dbr:Technology a skos:Concept ;
+    skos:prefLabel "Technology Themes"@en ;
+    skos:altLabel "Tech Themes"@en, "Technological Concepts"@en ;
+    skos:definition "Overarching themes related to technology and its impact on humanity."@en ;
+    skos:broader dbr:Science_fiction ;
+    skos:narrower dbr:Artificial_intelligence ;
+    skos:narrower dbr:Transhumanism ;
+    skos:narrower dbr:Virtual_reality ;
+    skos:narrower dbr:Nanotechnology ;
+    rdfs:comment "Key themes: innovation, progress, unintended consequences"@en .
+
+# --- Concept: Biotechnology ---
+dbr:Biotechnology a skos:Concept ;
+    skos:prefLabel "Biotechnology"@en ;
+    skos:altLabel "Biotech"@en, "Biological Technology"@en ;
+    skos:definition "Application of biological processes and organisms for technological purposes."@en ;
+    skos:broader dbr:Technology ;
+    skos:narrower dbr:Genetic_engineering ;
+    skos:narrower dbr:Cloning ;
+    skos:related dbr:Transhumanism ;
+    rdfs:comment "Key themes: biological manipulation, ethics, evolution"@en .
+
+# --- Concept: Postcyberpunk ---
+dbr:Postcyberpunk a skos:Concept ;
+    skos:prefLabel "Postcyberpunk"@en ;
+    skos:altLabel "Post-Cyberpunk"@en ;
+    skos:definition "Evolution of cyberpunk with more optimistic views on technology's role in society."@en ;
+    skos:broader dbr:Cyberpunk ;
+    skos:related dbr:Transhumanism ;
+    rdfs:comment "Key themes: technological optimism, social integration, cooperative solutions"@en ;
+    rdfs:comment "Representative works: Diamond Age, Accelerando"@en .
+
+# --- Concept: Biopunk ---
+dbr:Biopunk a skos:Concept ;
+    skos:prefLabel "Biopunk"@en ;
+    skos:altLabel "Bio-punk"@en, "Biological Cyberpunk"@en ;
+    skos:definition "Focuses on biotechnology, genetic engineering, and biological hacking."@en ;
+    skos:broader dbr:Cyberpunk ;
+    skos:related dbr:Genetic_engineering ;
+    skos:related dbr:Biotechnology ;
+    rdfs:comment "Key themes: biohacking, genetic modification, corporate bio-control"@en ;
+    rdfs:comment "Representative works: Oryx and Crake, The Windup Girl"@en .
+
+# --- Concept: Steampunk ---
+dbr:Steampunk a skos:Concept ;
+    skos:prefLabel "Steampunk"@en ;
+    skos:altLabel "Steam punk"@en, "Victorian SF"@en ;
+    skos:definition "Alternate history with Victorian-era aesthetics and steam-powered technology."@en ;
+    skos:broader dbr:Cyberpunk ;
+    skos:related dbr:AlternateHistory ;
+    rdfs:comment "Key themes: Victorian era, steam power, anachronistic technology"@en ;
+    rdfs:comment "Representative works: The Difference Engine, Leviathan"@en .

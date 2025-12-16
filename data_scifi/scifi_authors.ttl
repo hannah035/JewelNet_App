@@ -1,0 +1,645 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix schema: <http://schema.org/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+# --- Author: Aldous Huxley ---
+wd:Q81447 a foaf:Person , schema:Person ;
+    foaf:name "Aldous Huxley" ;
+    schema:name "Aldous Huxley"@en ;
+    schema:birthDate "1894"^^xsd:gYear ;
+    schema:deathDate "1963"^^xsd:gYear ;
+    schema:birthPlace "Godalming" ;
+    schema:nationality "United Kingdom" ;
+    schema:jobTitle "poet" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Aldous%20Huxley%201947.png> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Aldous%20Huxley%201947.png> ;
+    foaf:homepage <https://www.huxley.net> ;
+    schema:url <https://www.huxley.net> ;
+    rdfs:comment "Works: Brave New World"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Alfred Bester ---
+wd:Q286116 a foaf:Person , schema:Person ;
+    foaf:name "Alfred Bester" ;
+    schema:name "Alfred Bester"@en ;
+    schema:birthDate "1913"^^xsd:gYear ;
+    schema:deathDate "1987"^^xsd:gYear ;
+    schema:birthPlace "Manhattan" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "science fiction" ;
+    rdfs:comment "Works: The Stars My Destination"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Andy Weir ---
+wd:Q18590295 a foaf:Person , schema:Person ;
+    foaf:name "Andy Weir" ;
+    schema:name "Andy Weir"@en ;
+    schema:birthDate "1972"^^xsd:gYear ;
+    schema:birthPlace "Davis" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "science fiction" ;
+    rdfs:comment "Works: The Martian; Project Hail Mary"@en ;
+    schema:numberOfWorks 2 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Arthur C. Clarke ---
+wd:Q47087 a foaf:Person , schema:Person ;
+    foaf:name "Arthur C. Clarke" ;
+    schema:name "Arthur C. Clarke"@en ;
+    schema:birthDate "1917"^^xsd:gYear ;
+    schema:deathDate "2008"^^xsd:gYear ;
+    schema:birthPlace "Minehead" ;
+    schema:nationality "United Kingdom" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20C.%20Clarke%201965.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20C.%20Clarke%201965.jpg> ;
+    rdfs:comment "Works: 2001; Childhood's End; Rendezvous with Rama"@en ;
+    schema:numberOfWorks 3 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Blake Crouch ---
+wd:Q20630583 a foaf:Person , schema:Person ;
+    foaf:name "Blake Crouch" ;
+    schema:name "Blake Crouch"@en ;
+    schema:birthDate "1978"^^xsd:gYear ;
+    schema:birthPlace "Statesville" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "science fiction writer" ;
+    # schema:genre "novel" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Blake%20Crouch%20by%20Gage%20Skidmore.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Blake%20Crouch%20by%20Gage%20Skidmore.jpg> ;
+    foaf:homepage <http://blakecrouch.com> ;
+    schema:url <http://blakecrouch.com> ;
+    rdfs:comment "Works: Dark Matter"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Carl Sagan ---
+wd:Q410 a foaf:Person , schema:Person ;
+    foaf:name "Carl Sagan" ;
+    schema:name "Carl Sagan"@en ;
+    schema:birthDate "1934"^^xsd:gYear ;
+    schema:deathDate "1996"^^xsd:gYear ;
+    schema:birthPlace "Brooklyn" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "writer" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Sagan%20Planetary%20Society.JPG> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Sagan%20Planetary%20Society.JPG> ;
+    foaf:homepage <https://carlsagan.com> ;
+    schema:url <https://carlsagan.com> ;
+    rdfs:comment "Works: Contact"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Cixin Liu ---
+wd:Q607588 a foaf:Person , schema:Person ;
+    foaf:name "Cixin Liu" ;
+    schema:name "Cixin Liu"@en ;
+    schema:birthDate "1963"^^xsd:gYear ;
+    schema:birthPlace "Beijing" ;
+    schema:nationality "People's Republic of China" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Geek%20Bar%20Tor%20authors%20event%20-%20Cixin%20Liu%20%2818397919319%29.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Geek%20Bar%20Tor%20authors%20event%20-%20Cixin%20Liu%20%2818397919319%29.jpg> ;
+    rdfs:comment "Works: The Three-Body Problem"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Cormac McCarthy ---
+wd:Q272610 a foaf:Person , schema:Person ;
+    foaf:name "Cormac McCarthy" ;
+    schema:name "Cormac McCarthy"@en ;
+    schema:birthDate "1933"^^xsd:gYear ;
+    schema:deathDate "2023"^^xsd:gYear ;
+    schema:birthPlace "Providence" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "playwright" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Cormac%20McCarthy%20%28Child%20of%20God%20author%20portrait%20-%20high-res%29.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Cormac%20McCarthy%20%28Child%20of%20God%20author%20portrait%20-%20high-res%29.jpg> ;
+    foaf:homepage <https://cormacmccarthybooks.com/> ;
+    schema:url <https://cormacmccarthybooks.com/> ;
+    rdfs:comment "Works: The Road"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Dan Simmons ---
+wd:Q297538 a foaf:Person , schema:Person ;
+    foaf:name "Dan Simmons" ;
+    schema:name "Dan Simmons"@en ;
+    schema:birthDate "1948"^^xsd:gYear ;
+    schema:birthPlace "Peoria" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "science fiction" ;
+    rdfs:comment "Works: Hyperion"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# # --- Author: David Maule ---
+# :author_1 a foaf:Person , schema:Person ;
+#     foaf:name "David Maule" ;
+#     schema:name "David Maule"@en ;
+#     schema:jobTitle "adapter" ;
+#     schema:genre "graded readers" ;
+#     rdfs:comment "Works: 2001 (Penguin Reader adaptation)"@en ;
+#     schema:numberOfWorks 1 ;
+#     dcterms:source "Not Found in Wikidata" .
+
+# --- Author: Douglas Adams ---
+wd:Q42 a foaf:Person , schema:Person ;
+    foaf:name "Douglas Adams" ;
+    schema:name "Douglas Adams"@en ;
+    schema:birthDate "1952"^^xsd:gYear ;
+    schema:deathDate "2001"^^xsd:gYear ;
+    schema:birthPlace "Cambridge" ;
+    schema:nationality "United Kingdom" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "science fiction comedy" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Douglas%20adams%20portrait%20cropped.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Douglas%20adams%20portrait%20cropped.jpg> ;
+    foaf:homepage <http://www.douglasadams.com/> ;
+    schema:url <http://www.douglasadams.com/> ;
+    rdfs:comment "Works: The Hitchhiker's Guide to the Galaxy"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Ernest Cline ---
+wd:Q3732112 a foaf:Person , schema:Person ;
+    foaf:name "Ernest Cline" ;
+    schema:name "Ernest Cline"@en ;
+    schema:birthDate "1972"^^xsd:gYear ;
+    schema:birthPlace "Ashland" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/NBF2024-ernest-cline.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/NBF2024-ernest-cline.jpg> ;
+    foaf:homepage <http://www.ernestcline.com/> ;
+    schema:url <http://www.ernestcline.com/> ;
+    rdfs:comment "Works: Ready Player One (Movie Tie-In)"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Frank Herbert ---
+wd:Q7934 a foaf:Person , schema:Person ;
+    foaf:name "Frank Herbert" ;
+    schema:name "Frank Herbert"@en ;
+    schema:birthDate "1920"^^xsd:gYear ;
+    schema:deathDate "1986"^^xsd:gYear ;
+    schema:birthPlace "Tacoma" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "prose writer" ;
+    # schema:genre "science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Frank%20Herbert%201984%20%28square%29.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Frank%20Herbert%201984%20%28square%29.jpg> ;
+    rdfs:comment "Works: Frank Herbert's Dune Saga Collection: Books 1 - 6"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: George Orwell ---
+wd:Q3335 a foaf:Person , schema:Person ;
+    foaf:name "George Orwell" ;
+    schema:name "George Orwell"@en ;
+    schema:birthDate "1903"^^xsd:gYear ;
+    schema:deathDate "1950"^^xsd:gYear ;
+    schema:birthPlace "Motihari" ;
+    schema:nationality "France" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "dystopian literature" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/George%20Orwell%20press%20photo.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/George%20Orwell%20press%20photo.jpg> ;
+    rdfs:comment "Works: 1984"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: H. G. Wells ---
+wd:Q42511 a foaf:Person , schema:Person ;
+    foaf:name "H. G. Wells" ;
+    schema:name "H. G. Wells"@en ;
+    schema:birthDate "1866"^^xsd:gYear ;
+    schema:deathDate "1946"^^xsd:gYear ;
+    schema:birthPlace "Bromley" ;
+    schema:nationality "United Kingdom" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/H.G.%20Wells%20by%20Beresford.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/H.G.%20Wells%20by%20Beresford.jpg> ;
+    rdfs:comment "Works: The Time Machine; The War of the Worlds by H. G. Wells - Delphi Classics (Illustrated)"@en ;
+    schema:numberOfWorks 2 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Isaac Asimov ---
+wd:Q34981 a foaf:Person , schema:Person ;
+    foaf:name "Isaac Asimov" ;
+    schema:name "Isaac Asimov"@en ;
+    schema:birthDate "1920"^^xsd:gYear ;
+    schema:deathDate "1992"^^xsd:gYear ;
+    schema:birthPlace "Petrovichi" ;
+    schema:nationality "Russian Socialist Federative Soviet Republic" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Isaac.Asimov01.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Isaac.Asimov01.jpg> ;
+    foaf:homepage <http://www.asimovonline.com/> ;
+    schema:url <http://www.asimovonline.com/> ;
+    rdfs:comment "Works: Foundation; I, Robot; Foundation and Empire; Second Foundation"@en ;
+    schema:numberOfWorks 4 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: James S. A. Corey ---
+wd:Q1159871 a foaf:Person , schema:Person ;
+    foaf:name "James S. A. Corey" ;
+    schema:name "James S. A. Corey"@en ;
+    schema:birthDate "1969"^^xsd:gYear ;
+    schema:birthPlace "Albuquerque" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "writer" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Abraham.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Abraham.jpg> ;
+    foaf:homepage <http://danielabraham.com> ;
+    schema:url <http://danielabraham.com> ;
+    rdfs:comment "Works: Leviathan Wakes"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Jeff VanderMeer ---
+wd:Q1038440 a foaf:Person , schema:Person ;
+    foaf:name "Jeff VanderMeer" ;
+    schema:name "Jeff VanderMeer"@en ;
+    schema:birthDate "1968"^^xsd:gYear ;
+    schema:birthPlace "Bellefonte" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "writer" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/JeffVanderMeer2019.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/JeffVanderMeer2019.jpg> ;
+    foaf:homepage <https://www.jeffvandermeer.com/> ;
+    schema:url <https://www.jeffvandermeer.com/> ;
+    rdfs:comment "Works: Annihilation"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Joe Haldeman ---
+wd:Q347461 a foaf:Person , schema:Person ;
+    foaf:name "Joe Haldeman" ;
+    schema:name "Joe Haldeman"@en ;
+    schema:birthDate "1943"^^xsd:gYear ;
+    schema:birthPlace "Oklahoma City" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "science fiction literature" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Worldcon%2075%20in%20Helsinki%202017%20208.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Worldcon%2075%20in%20Helsinki%202017%20208.jpg> ;
+    foaf:homepage <http://www.joehaldeman.com/> ;
+    schema:url <http://www.joehaldeman.com/> ;
+    rdfs:comment "Works: The Forever War"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: John Scalzi ---
+wd:Q277308 a foaf:Person , schema:Person ;
+    foaf:name "John Scalzi" ;
+    schema:name "John Scalzi"@en ;
+    schema:birthDate "1969"^^xsd:gYear ;
+    schema:birthPlace "Fairfield" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "science fiction literature" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/John%20Scalzi%20by%20Gage%20Skidmore.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/John%20Scalzi%20by%20Gage%20Skidmore.jpg> ;
+    foaf:homepage <http://www.scalzi.com/> ;
+    schema:url <http://www.scalzi.com/> ;
+    rdfs:comment "Works: Old Man's War"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Kurt Vonnegut ---
+wd:Q49074 a foaf:Person , schema:Person ;
+    foaf:name "Kurt Vonnegut" ;
+    schema:name "Kurt Vonnegut"@en ;
+    schema:birthDate "1922"^^xsd:gYear ;
+    schema:deathDate "2007"^^xsd:gYear ;
+    schema:birthPlace "Indianapolis" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "surreal humour" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Kurt%20Vonnegut%20by%20Bernard%20Gotfryd%20%281965%29.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Kurt%20Vonnegut%20by%20Bernard%20Gotfryd%20%281965%29.jpg> ;
+    foaf:homepage <https://www.vonnegut.com> ;
+    schema:url <https://www.vonnegut.com> ;
+    rdfs:comment "Works: Slaughterhouse-Five; Cat's Cradle"@en ;
+    schema:numberOfWorks 2 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Larry Niven ---
+wd:Q316610 a foaf:Person , schema:Person ;
+    foaf:name "Larry Niven" ;
+    schema:name "Larry Niven"@en ;
+    schema:birthDate "1938"^^xsd:gYear ;
+    schema:birthPlace "Los Angeles" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "hard science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/LarryNiven.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/LarryNiven.jpg> ;
+    foaf:homepage <http://larryniven.net/> ;
+    schema:url <http://larryniven.net/> ;
+    rdfs:comment "Works: Ringworld"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Lois Lowry ---
+wd:Q238124 a foaf:Person , schema:Person ;
+    foaf:name "Lois Lowry" ;
+    schema:name "Lois Lowry"@en ;
+    schema:birthDate "1937"^^xsd:gYear ;
+    schema:birthPlace "Honolulu" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "writer" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Lois%20Lowry%202016.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Lois%20Lowry%202016.jpg> ;
+    foaf:homepage <http://www.loislowry.com> ;
+    schema:url <http://www.loislowry.com> ;
+    rdfs:comment "Works: The Giver"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Madeleine L'Engle ---
+wd:Q257261 a foaf:Person , schema:Person ;
+    foaf:name "Madeleine L'Engle" ;
+    schema:name "Madeleine L'Engle"@en ;
+    schema:birthDate "1918"^^xsd:gYear ;
+    schema:deathDate "2007"^^xsd:gYear ;
+    schema:birthPlace "New York City" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "essayist" ;
+    # schema:genre "feminist science fiction" ;
+    foaf:homepage <http://www.madeleinelengle.com/> ;
+    schema:url <http://www.madeleinelengle.com/> ;
+    rdfs:comment "Works: A Wrinkle in Time"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Margaret Atwood ---
+wd:Q183492 a foaf:Person , schema:Person ;
+    foaf:name "Margaret Atwood" ;
+    schema:name "Margaret Atwood"@en ;
+    schema:birthDate "1939"^^xsd:gYear ;
+    schema:birthPlace "Ottawa" ;
+    schema:nationality "Canada" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Margaret%20Atwood%20%2852161564186%29%20%28cropped%29.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Margaret%20Atwood%20%2852161564186%29%20%28cropped%29.jpg> ;
+    foaf:homepage <https://margaretatwood.ca> ;
+    schema:url <https://margaretatwood.ca> ;
+    rdfs:comment "Works: The Handmaid's Tale"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Mary Shelley ---
+wd:Q47152 a foaf:Person , schema:Person ;
+    foaf:name "Mary Shelley" ;
+    schema:name "Mary Shelley"@en ;
+    schema:birthDate "1797"^^xsd:gYear ;
+    schema:deathDate "1851"^^xsd:gYear ;
+    schema:birthPlace "Somers Town" ;
+    schema:nationality "United Kingdom" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "Gothic novel" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Rothwell%20%281800-1868%29%20-%20Mary%20Wollstonecraft%20Shelley%20-%20NPG%201235%20-%20National%20Portrait%20Gallery.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Rothwell%20%281800-1868%29%20-%20Mary%20Wollstonecraft%20Shelley%20-%20NPG%201235%20-%20National%20Portrait%20Gallery.jpg> ;
+    rdfs:comment "Works: Frankenstein"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Michael Crichton ---
+wd:Q172140 a foaf:Person , schema:Person ;
+    foaf:name "Michael Crichton" ;
+    schema:name "Michael Crichton"@en ;
+    schema:birthDate "1942"^^xsd:gYear ;
+    schema:deathDate "2008"^^xsd:gYear ;
+    schema:birthPlace "Chicago" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "action film" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/MichaelCrichton%202.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/MichaelCrichton%202.jpg> ;
+    foaf:homepage <http://www.michaelcrichton.com/> ;
+    schema:url <http://www.michaelcrichton.com/> ;
+    rdfs:comment "Works: Jurassic Park"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Neal Stephenson ---
+wd:Q312853 a foaf:Person , schema:Person ;
+    foaf:name "Neal Stephenson" ;
+    schema:name "Neal Stephenson"@en ;
+    schema:birthDate "1959"^^xsd:gYear ;
+    schema:birthPlace "Fort Meade" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "essay" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Neal%20Stephenson%20in%202019%20A%20021.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Neal%20Stephenson%20in%202019%20A%20021.jpg> ;
+    foaf:homepage <https://www.nealstephenson.com/> ;
+    schema:url <https://www.nealstephenson.com/> ;
+    rdfs:comment "Works: Snow Crash"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Orson Scott Card ---
+wd:Q217110 a foaf:Person , schema:Person ;
+    foaf:name "Orson Scott Card" ;
+    schema:name "Orson Scott Card"@en ;
+    schema:birthDate "1951"^^xsd:gYear ;
+    schema:birthPlace "Richland" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Orson%20Scott%20Card%20at%20BYU%20Symposium%2020080216%20closeup.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Orson%20Scott%20Card%20at%20BYU%20Symposium%2020080216%20closeup.jpg> ;
+    foaf:homepage <http://hatrack.com> ;
+    schema:url <http://hatrack.com> ;
+    rdfs:comment "Works: Ender's Game; Speaker for the Dead"@en ;
+    schema:numberOfWorks 2 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Philip K. Dick ---
+wd:Q171091 a foaf:Person , schema:Person ;
+    foaf:name "Philip K. Dick" ;
+    schema:name "Philip K. Dick"@en ;
+    schema:birthDate "1928"^^xsd:gYear ;
+    schema:deathDate "1982"^^xsd:gYear ;
+    schema:birthPlace "Chicago" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Philip%20K%20Dick%20in%20early%201960s%20%28photo%20by%20Arthur%20Knight%29%2002%20%28cropped%29.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Philip%20K%20Dick%20in%20early%201960s%20%28photo%20by%20Arthur%20Knight%29%2002%20%28cropped%29.jpg> ;
+    rdfs:comment "Works: Do Androids Dream of Electric Sheep?"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Pierce Brown ---
+wd:Q19665989 a foaf:Person , schema:Person ;
+    foaf:name "Pierce Brown" ;
+    schema:name "Pierce Brown"@en ;
+    schema:birthDate "1988"^^xsd:gYear ;
+    schema:birthPlace "Denver" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "speculative fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Pierce%20Brown%20by%20Gage%20Skidmore.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Pierce%20Brown%20by%20Gage%20Skidmore.jpg> ;
+    foaf:homepage <https://www.piercebrown.com/> ;
+    schema:url <https://www.piercebrown.com/> ;
+    rdfs:comment "Works: Red Rising"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Ray Bradbury ---
+wd:Q40640 a foaf:Person , schema:Person ;
+    foaf:name "Ray Bradbury" ;
+    schema:name "Ray Bradbury"@en ;
+    schema:birthDate "1920"^^xsd:gYear ;
+    schema:deathDate "2012"^^xsd:gYear ;
+    schema:birthPlace "Waukegan" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "fantasy" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Ray%20Bradbury%20%281975%29%20-cropped-.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Ray%20Bradbury%20%281975%29%20-cropped-.jpg> ;
+    foaf:homepage <https://raybradbury.com> ;
+    schema:url <https://raybradbury.com> ;
+    rdfs:comment "Works: Fahrenheit 451 - Ray Bradbury, New Edition; The Martian Chronicles"@en ;
+    schema:numberOfWorks 2 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Robert A. Heinlein ---
+wd:Q123078 a foaf:Person , schema:Person ;
+    foaf:name "Robert A. Heinlein" ;
+    schema:name "Robert A. Heinlein"@en ;
+    schema:birthDate "1907"^^xsd:gYear ;
+    schema:deathDate "1988"^^xsd:gYear ;
+    schema:birthPlace "Butler" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Heinlein-face.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Heinlein-face.jpg> ;
+    rdfs:comment "Works: Stranger in a Strange Land; Starship Troopers; The Moon Is a Harsh Mistress"@en ;
+    schema:numberOfWorks 3 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Ryan North ---
+wd:Q3309228 a foaf:Person , schema:Person ;
+    foaf:name "Ryan North" ;
+    schema:name "Ryan North"@en ;
+    schema:birthDate "1980"^^xsd:gYear ;
+    schema:birthPlace "Ottawa" ;
+    schema:nationality "Canada" ;
+    schema:jobTitle "writer" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%B0%D0%B9%D0%B0%D0%BD%20%D0%9D%D0%BE%D1%80%D1%82%20%D0%BD%D0%B0%20%D0%91%D0%B8%D0%B3%D1%84%D0%B5%D1%81%D1%82%202018%20%281%29%20%28cropped%29.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%B0%D0%B9%D0%B0%D0%BD%20%D0%9D%D0%BE%D1%80%D1%82%20%D0%BD%D0%B0%20%D0%91%D0%B8%D0%B3%D1%84%D0%B5%D1%81%D1%82%202018%20%281%29%20%28cropped%29.jpg> ;
+    foaf:homepage <http://ryannorth.ca/> ;
+    schema:url <http://ryannorth.ca/> ;
+    rdfs:comment "Works: Slaughterhouse-Five"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Stanislaw Lem ---
+wd:Q6530 a foaf:Person , schema:Person ;
+    foaf:name "Stanisław Lem" ;
+    schema:name "Stanisław Lem"@en ;
+    schema:birthDate "1921"^^xsd:gYear ;
+    schema:deathDate "2006"^^xsd:gYear ;
+    schema:birthPlace "Lviv" ;
+    schema:nationality "Poland" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Stanis%C5%82aw%20Lem%20%281966%29.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Stanis%C5%82aw%20Lem%20%281966%29.jpg> ;
+    foaf:homepage <https://lem.pl/> ;
+    schema:url <https://lem.pl/> ;
+    rdfs:comment "Works: Solaris"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Suzanne Collins ---
+wd:Q228624 a foaf:Person , schema:Person ;
+    foaf:name "Suzanne Collins" ;
+    schema:name "Suzanne Collins"@en ;
+    schema:birthDate "1962"^^xsd:gYear ;
+    schema:birthPlace "Hartford" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "science fiction writer" ;
+    # schema:genre "speculative fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Suzanne%20Collins%20David%20Shankbone%202010%20%28cropped%29.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Suzanne%20Collins%20David%20Shankbone%202010%20%28cropped%29.jpg> ;
+    foaf:homepage <http://www.suzannecollinsbooks.com> ;
+    schema:url <http://www.suzannecollinsbooks.com> ;
+    rdfs:comment "Works: The Hunger Games (movie tie-in)"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Ursula K. Le Guin ---
+wd:Q181659 a foaf:Person , schema:Person ;
+    foaf:name "Ursula K. Le Guin" ;
+    schema:name "Ursula K. Le Guin"@en ;
+    schema:birthDate "1929"^^xsd:gYear ;
+    schema:deathDate "2018"^^xsd:gYear ;
+    schema:birthPlace "Berkeley" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "novelist" ;
+    # schema:genre "feminist science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Ursula%20Le%20Guin%20%283551195631%29%20b%20%28cropped%29.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Ursula%20Le%20Guin%20%283551195631%29%20b%20%28cropped%29.jpg> ;
+    foaf:homepage <https://www.ursulakleguin.com> ;
+    schema:url <https://www.ursulakleguin.com> ;
+    rdfs:comment "Works: The Left Hand of Darkness; The Dispossessed"@en ;
+    schema:numberOfWorks 2 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: Vernor Vinge ---
+wd:Q312405 a foaf:Person , schema:Person ;
+    foaf:name "Vernor Vinge" ;
+    schema:name "Vernor Vinge"@en ;
+    schema:birthDate "1944"^^xsd:gYear ;
+    schema:deathDate "2024"^^xsd:gYear ;
+    schema:birthPlace "Waukesha" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "writer" ;
+    # schema:genre "science fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/Vernor%20Vinge%20small.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/Vernor%20Vinge%20small.jpg> ;
+    rdfs:comment "Works: A Fire Upon The Deep"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .
+
+# --- Author: William Gibson ---
+wd:Q980844 a foaf:Person , schema:Person ;
+    foaf:name "William Gibson" ;
+    schema:name "William Gibson"@en ;
+    schema:birthDate "1914"^^xsd:gYear ;
+    schema:deathDate "2008"^^xsd:gYear ;
+    schema:birthPlace "New York City" ;
+    schema:nationality "United States" ;
+    schema:jobTitle "poet" ;
+    # schema:genre "drama fiction" ;
+    foaf:depiction <http://commons.wikimedia.org/wiki/Special:FilePath/William%20Gibson%20%28playwright%29.jpg> ;
+    schema:image <http://commons.wikimedia.org/wiki/Special:FilePath/William%20Gibson%20%28playwright%29.jpg> ;
+    rdfs:comment "Works: Neuromancer"@en ;
+    schema:numberOfWorks 1 ;
+    dcterms:source "Wikidata" .

@@ -1,0 +1,19 @@
+# JewelNet Knowledge Graph Application - 套件需求
+# 安裝方式：pip install -r requirements.txt
+
+# 核心套件
+streamlit>=1.28.0
+rdflib>=7.0.0
+openai>=0.28.0
+
+# 資料處理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 可選：視覺化
+matplotlib>=3.7.0
+plotly>=5.14.0
+
+# 可選：進階 NLP
+# langchain>=0.0.200
+# sentence-transformers>=2.2.0
